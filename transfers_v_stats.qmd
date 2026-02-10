@@ -1,0 +1,224 @@
+---
+title: "Transfers v Stats"
+format: html
+editor: visual
+---
+
+```{r}
+library(tidyverse)
+library(ggplot2)
+```
+
+```{r}
+CFB_stat_transfer_merge <- read_csv("Data/CFB_stat_transfer_merge.csv")
+
+CFB_stat_transfer_merge
+```
+
+```{r}
+colnames(CFB_stat_transfer_merge)
+```
+
+### Passing Success Rate
+
+```{r}
+off_pass_sr_mod <- merge_stats %>%
+  lm(adj_off_pass_success_rate ~ off_pass_sr_pct*as.factor(year),
+     data = .)
+
+summary(off_pass_sr_mod)
+
+merge_stats %>%
+  ggplot(aes(x = off_pass_sr_pct, 
+             y = adj_off_pass_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Passing Success Rate') +
+  theme_classic()
+```
+
+```{r}
+def_pass_sr_mod <- merge_stats %>%
+  lm(adj_def_pass_success_rate ~ def_pass_sr_pct*as.factor(year),
+     data = .)
+
+summary(def_pass_sr_mod)
+
+merge_stats %>%
+  ggplot(aes(x = def_pass_sr_pct, 
+             y = adj_def_pass_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Passing Success Rate') +
+  theme_classic()
+```
+
+### Passing Explosiveness
+
+```{r}
+off_pass_exp_mod <- merge_stats %>%
+  lm(adj_off_pass_explosiveness ~ off_pass_exp_pct*as.factor(year),
+     data = .)
+
+summary(off_pass_exp_mod)
+
+merge_stats %>%
+  ggplot(aes(x = off_pass_exp_pct, 
+             y = adj_off_pass_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Passing Explosiveness') +
+  theme_classic()
+```
+
+```{r}
+def_pass_exp_mod <- merge_stats %>%
+  lm(adj_def_pass_explosiveness ~ def_pass_exp_pct*as.factor(year),
+     data = .)
+
+summary(def_pass_exp_mod)
+
+merge_stats %>%
+  ggplot(aes(x = def_pass_exp_pct, 
+             y = adj_def_pass_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Passing Explosiveness') +
+  theme_classic()
+```
+
+### Rushing Success Rates
+
+```{r}
+off_rush_sr_mod <- merge_stats %>%
+  lm(adj_off_rush_success_rate ~ off_rush_sr_pct*as.factor(year),
+     data = .)
+
+summary(off_rush_sr_mod)
+
+merge_stats %>%
+  ggplot(aes(x = off_rush_sr_pct, 
+             y = adj_off_rush_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Rushing Success Rate') +
+  theme_classic()
+```
+
+```{r}
+def_rush_sr_mod <- merge_stats %>%
+  lm(adj_def_rush_success_rate ~ def_rush_sr_pct*as.factor(year),
+     data = .)
+
+summary(def_rush_sr_mod)
+
+merge_stats %>%
+  ggplot(aes(x = def_rush_sr_pct, 
+             y = adj_def_rush_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Rushing Success Rate') +
+  theme_classic()
+```
+
+### Rushing Explosiveness
+
+```{r}
+off_rush_exp_mod <- merge_stats %>%
+  lm(adj_off_rush_explosiveness ~ off_rush_exp_pct*as.factor(year),
+     data = .)
+
+summary(off_rush_exp_mod)
+
+merge_stats %>%
+  ggplot(aes(x = off_rush_exp_pct, 
+             y = adj_off_rush_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Rushing Explosiveness') +
+  theme_classic()
+```
+
+```{r}
+def_rush_exp_mod <- merge_stats %>%
+  lm(adj_def_rush_explosiveness ~ def_rush_exp_pct*as.factor(year),
+     data = .)
+
+summary(def_rush_exp_mod)
+
+merge_stats %>%
+  ggplot(aes(x = def_rush_exp_pct, 
+             y = adj_def_rush_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Rushing Explosiveness') +
+  theme_classic()
+```
+
+### Front 7 Havoc Rate
+
+```{r}
+off_havoc_mod <- merge_stats %>%
+  lm(adj_off_havoc_front_seven ~ off_havoc_pct*as.factor(year),
+     data = .)
+
+summary(off_havoc_mod)
+
+merge_stats %>%
+  ggplot(aes(x = off_havoc_pct, 
+             y = adj_off_havoc_front_seven, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Front 7 Havoc Rate') +
+  theme_classic()
+```
+
+```{r}
+def_havoc_mod <- merge_stats %>%
+  lm(adj_def_havoc_front_seven ~ def_havoc_pct*as.factor(year),
+     data = .)
+
+summary(def_havoc_mod)
+
+merge_stats %>%
+  ggplot(aes(x = def_havoc_pct, 
+             y = adj_def_havoc_front_seven, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Front 7 Havoc Rate') +
+  theme_classic()
+```
+
+# Gap Filling Visual
+
+```{r}
+gap_filling <- read_csv("Data/CFB_gap_filling.csv")
+
+gap_filling
+```
+
+```{r}
+gap_filling %>%
+  ggplot(aes(x = off_improvement,
+             y = filled_off_gap)) +
+  geom_boxplot() +
+  labs(title = 'Offense Gap Improvement') +
+  theme_classic()
+
+gap_filling %>%
+  ggplot(aes(x = -def_improvement,
+             y = filled_def_gap)) +
+  geom_boxplot() +
+  labs(title = 'Defense Gap Improvement') +
+  theme_classic()
+```

@@ -1,0 +1,1393 @@
+team,from_division,position,total_transfers,total_players
+Alabama,G5,DB,1,1
+Alabama,G5,PK,1,1
+Alabama,P5,CB,0,1
+Alabama,P5,DB,3,13
+Alabama,P5,DE,0,1
+Alabama,P5,DL,1,9
+Alabama,P5,DT,0,1
+Alabama,P5,EDGE,0,1
+Alabama,P5,LB,0,12
+Alabama,P5,LS,0,3
+Alabama,P5,OL,2,15
+Alabama,P5,P,0,2
+Alabama,P5,PK,0,2
+Alabama,P5,QB,1,5
+Alabama,P5,RB,0,5
+Alabama,P5,S,1,2
+Alabama,P5,TE,1,9
+Alabama,P5,WR,1,10
+Arizona,G5,DL,2,2
+Arizona,G5,LB,1,1
+Arizona,G5,LS,2,2
+Arizona,G5,OL,3,3
+Arizona,G5,QB,1,1
+Arizona,G5,RB,2,2
+Arizona,G5,TE,1,1
+Arizona,G5,WR,1,1
+Arizona,P5,CB,0,2
+Arizona,P5,DB,3,12
+Arizona,P5,DL,2,13
+Arizona,P5,EDGE,0,1
+Arizona,P5,LB,2,9
+Arizona,P5,OL,2,13
+Arizona,P5,P,0,1
+Arizona,P5,PK,0,2
+Arizona,P5,QB,0,3
+Arizona,P5,RB,1,3
+Arizona,P5,S,0,1
+Arizona,P5,TE,0,7
+Arizona,P5,WR,0,11
+Arizona,fcs,DB,1,1
+Arizona,fcs,OL,1,1
+Arizona,fcs,QB,1,1
+Arizona State,G5,DB,1,1
+Arizona State,G5,LB,2,2
+Arizona State,G5,OL,1,1
+Arizona State,G5,QB,1,1
+Arizona State,G5,TE,1,1
+Arizona State,P5,CB,0,1
+Arizona State,P5,DB,4,13
+Arizona State,P5,DE,0,1
+Arizona State,P5,DL,7,18
+Arizona State,P5,LB,1,5
+Arizona State,P5,LS,0,1
+Arizona State,P5,OL,2,14
+Arizona State,P5,P,0,2
+Arizona State,P5,PK,1,2
+Arizona State,P5,QB,2,3
+Arizona State,P5,RB,2,5
+Arizona State,P5,S,0,2
+Arizona State,P5,TE,2,4
+Arizona State,P5,WR,2,14
+Arizona State,fcs,LS,1,1
+Arkansas,G5,DB,3,3
+Arkansas,G5,LB,1,1
+Arkansas,G5,OL,1,1
+Arkansas,G5,PK,1,1
+Arkansas,G5,QB,2,2
+Arkansas,G5,TE,1,1
+Arkansas,G5,WR,2,2
+Arkansas,P5,CB,0,2
+Arkansas,P5,DB,2,14
+Arkansas,P5,DL,0,11
+Arkansas,P5,FB,0,1
+Arkansas,P5,LB,2,8
+Arkansas,P5,LS,0,3
+Arkansas,P5,OL,4,14
+Arkansas,P5,P,0,1
+Arkansas,P5,PK,1,1
+Arkansas,P5,QB,0,1
+Arkansas,P5,RB,2,5
+Arkansas,P5,S,0,2
+Arkansas,P5,TE,0,6
+Arkansas,P5,WR,1,13
+Arkansas,fcs,DL,1,1
+Arkansas,fcs,PK,1,1
+Arkansas,fcs,TE,1,1
+Auburn,G5,DE,1,1
+Auburn,G5,OL,1,1
+Auburn,G5,WR,1,1
+Auburn,P5,CB,1,5
+Auburn,P5,DB,0,2
+Auburn,P5,DE,0,1
+Auburn,P5,DL,4,10
+Auburn,P5,LB,1,6
+Auburn,P5,LS,0,1
+Auburn,P5,NT,0,1
+Auburn,P5,OL,1,12
+Auburn,P5,P,0,2
+Auburn,P5,PK,0,1
+Auburn,P5,QB,0,5
+Auburn,P5,RB,0,7
+Auburn,P5,S,2,9
+Auburn,P5,TE,1,8
+Auburn,P5,WR,2,8
+Auburn,fcs,S,1,1
+BYU,G5,OL,1,1
+BYU,G5,QB,3,3
+BYU,P5,CB,0,6
+BYU,P5,DB,0,3
+BYU,P5,DE,0,5
+BYU,P5,DL,0,2
+BYU,P5,DT,0,2
+BYU,P5,LB,1,11
+BYU,P5,LS,0,1
+BYU,P5,OL,1,13
+BYU,P5,P,1,2
+BYU,P5,PK,0,2
+BYU,P5,QB,0,3
+BYU,P5,RB,0,7
+BYU,P5,S,0,8
+BYU,P5,TE,0,8
+BYU,P5,WR,1,8
+BYU,fcs,CB,1,1
+BYU,fcs,LB,1,1
+Baylor,G5,DT,1,1
+Baylor,G5,LB,2,2
+Baylor,G5,QB,1,1
+Baylor,G5,S,2,2
+Baylor,G5,WR,2,2
+Baylor,P5,CB,1,9
+Baylor,P5,DB,0,1
+Baylor,P5,DE,0,1
+Baylor,P5,DL,0,9
+Baylor,P5,EDGE,1,1
+Baylor,P5,LB,0,11
+Baylor,P5,LS,0,2
+Baylor,P5,OL,2,12
+Baylor,P5,P,0,1
+Baylor,P5,PK,0,3
+Baylor,P5,QB,0,3
+Baylor,P5,RB,0,4
+Baylor,P5,S,0,10
+Baylor,P5,TE,1,6
+Baylor,P5,WR,0,6
+Baylor,fcs,DL,1,1
+Baylor,fcs,OL,2,2
+Boston College,G5,CB,1,1
+Boston College,G5,QB,1,1
+Boston College,P5,DB,2,12
+Boston College,P5,DE,0,3
+Boston College,P5,DL,1,9
+Boston College,P5,DT,0,4
+Boston College,P5,LB,0,11
+Boston College,P5,LS,0,1
+Boston College,P5,OL,0,14
+Boston College,P5,P,0,1
+Boston College,P5,PK,0,3
+Boston College,P5,QB,0,5
+Boston College,P5,RB,3,6
+Boston College,P5,S,0,2
+Boston College,P5,TE,1,3
+Boston College,P5,WR,2,12
+Boston College,fcs,DB,1,1
+Boston College,fcs,DL,1,1
+California,G5,OL,2,2
+California,G5,QB,2,2
+California,G5,RB,1,1
+California,G5,WR,1,1
+California,P5,DB,1,13
+California,P5,DL,2,10
+California,P5,LB,1,12
+California,P5,LS,0,2
+California,P5,OL,1,12
+California,P5,P,0,1
+California,P5,PK,1,3
+California,P5,QB,0,2
+California,P5,RB,0,5
+California,P5,S,1,1
+California,P5,TE,2,6
+California,P5,WR,4,11
+California,fcs,DB,1,1
+California,fcs,LB,3,3
+California,fcs,OL,1,1
+Cincinnati,G5,CB,1,1
+Cincinnati,G5,DL,1,1
+Cincinnati,G5,LB,1,1
+Cincinnati,G5,WR,2,2
+Cincinnati,P5,DB,3,7
+Cincinnati,P5,DE,1,3
+Cincinnati,P5,DL,1,7
+Cincinnati,P5,LB,1,10
+Cincinnati,P5,LS,0,2
+Cincinnati,P5,OL,0,11
+Cincinnati,P5,P,1,3
+Cincinnati,P5,PK,0,2
+Cincinnati,P5,QB,1,4
+Cincinnati,P5,RB,1,4
+Cincinnati,P5,S,1,2
+Cincinnati,P5,TE,2,4
+Cincinnati,P5,WR,0,7
+Cincinnati,fcs,CB,1,1
+Cincinnati,fcs,DL,2,2
+Cincinnati,fcs,LB,1,1
+Cincinnati,fcs,LS,1,1
+Cincinnati,fcs,RB,1,1
+Cincinnati,fcs,S,1,1
+Cincinnati,fcs,WR,1,1
+Clemson,P5,C,0,1
+Clemson,P5,CB,0,7
+Clemson,P5,DB,0,3
+Clemson,P5,DE,0,7
+Clemson,P5,DL,0,3
+Clemson,P5,DT,0,7
+Clemson,P5,LB,0,9
+Clemson,P5,LS,0,3
+Clemson,P5,OL,1,17
+Clemson,P5,P,0,2
+Clemson,P5,PK,0,3
+Clemson,P5,QB,0,4
+Clemson,P5,RB,0,9
+Clemson,P5,S,0,12
+Clemson,P5,TE,0,6
+Clemson,P5,WR,0,10
+Clemson,fcs,P,1,1
+Colorado,G5,CB,1,1
+Colorado,G5,DE,1,1
+Colorado,G5,DL,1,1
+Colorado,G5,LB,2,2
+Colorado,G5,OL,1,1
+Colorado,G5,OT,1,1
+Colorado,G5,TE,1,1
+Colorado,G5,WR,1,1
+Colorado,P5,CB,1,2
+Colorado,P5,DB,2,4
+Colorado,P5,DE,5,8
+Colorado,P5,DL,0,1
+Colorado,P5,DT,3,4
+Colorado,P5,G,1,3
+Colorado,P5,LB,0,5
+Colorado,P5,LS,1,3
+Colorado,P5,OL,4,6
+Colorado,P5,OT,0,1
+Colorado,P5,P,0,1
+Colorado,P5,PK,0,3
+Colorado,P5,QB,2,5
+Colorado,P5,RB,2,4
+Colorado,P5,S,0,6
+Colorado,P5,TE,1,5
+Colorado,P5,WR,3,12
+Colorado,fcs,CB,1,1
+Colorado,fcs,G,1,1
+Colorado,fcs,LB,1,1
+Colorado,fcs,QB,1,1
+Colorado,fcs,S,1,1
+Duke,G5,CB,1,1
+Duke,G5,DT,2,2
+Duke,G5,P,1,1
+Duke,G5,RB,1,1
+Duke,G5,WR,1,1
+Duke,P5,CB,0,4
+Duke,P5,DE,0,6
+Duke,P5,DT,0,3
+Duke,P5,LB,0,9
+Duke,P5,LS,0,4
+Duke,P5,OL,3,8
+Duke,P5,PK,0,2
+Duke,P5,QB,1,4
+Duke,P5,RB,0,5
+Duke,P5,S,1,8
+Duke,P5,TE,0,5
+Duke,P5,WR,0,8
+Duke,fcs,CB,1,1
+Duke,fcs,DT,1,1
+Duke,fcs,LB,2,2
+Duke,fcs,OL,5,5
+Duke,fcs,P,1,1
+Duke,fcs,PK,1,1
+Duke,fcs,QB,1,1
+Duke,fcs,RB,1,1
+Florida,G5,DB,1,1
+Florida,G5,EDGE,1,1
+Florida,G5,OL,1,1
+Florida,G5,QB,1,1
+Florida,G5,TE,1,1
+Florida,Other,PK,1,1
+Florida,P5,CB,0,1
+Florida,P5,DB,4,15
+Florida,P5,DE,0,2
+Florida,P5,DL,0,10
+Florida,P5,EDGE,0,5
+Florida,P5,LB,1,8
+Florida,P5,LS,0,2
+Florida,P5,OL,1,14
+Florida,P5,P,0,1
+Florida,P5,PK,0,1
+Florida,P5,QB,0,1
+Florida,P5,RB,0,5
+Florida,P5,TE,0,6
+Florida,P5,WR,2,13
+Florida,fcs,DL,1,1
+Florida,fcs,PK,1,1
+Florida State,G5,DL,1,1
+Florida State,P5,DB,3,18
+Florida State,P5,DE,0,1
+Florida State,P5,DL,3,16
+Florida State,P5,LB,2,11
+Florida State,P5,LS,0,2
+Florida State,P5,OL,2,14
+Florida State,P5,P,0,2
+Florida State,P5,PK,0,1
+Florida State,P5,QB,1,4
+Florida State,P5,RB,2,5
+Florida State,P5,TE,0,5
+Florida State,P5,WR,2,10
+Florida State,fcs,OL,1,1
+Georgia,G5,TE,1,1
+Georgia,P5,C,0,1
+Georgia,P5,CB,0,2
+Georgia,P5,DB,2,14
+Georgia,P5,DE,0,2
+Georgia,P5,DL,1,8
+Georgia,P5,DT,0,1
+Georgia,P5,LB,0,10
+Georgia,P5,LS,1,3
+Georgia,P5,OL,0,14
+Georgia,P5,P,0,2
+Georgia,P5,PK,1,4
+Georgia,P5,QB,1,5
+Georgia,P5,RB,1,5
+Georgia,P5,S,0,2
+Georgia,P5,TE,1,5
+Georgia,P5,WR,3,15
+Georgia Tech,G5,LS,1,1
+Georgia Tech,G5,OL,1,1
+Georgia Tech,P5,C,0,1
+Georgia Tech,P5,DB,3,16
+Georgia Tech,P5,DL,2,10
+Georgia Tech,P5,DT,0,1
+Georgia Tech,P5,EDGE,0,2
+Georgia Tech,P5,LB,3,12
+Georgia Tech,P5,LS,0,3
+Georgia Tech,P5,OL,1,11
+Georgia Tech,P5,P,0,2
+Georgia Tech,P5,PK,0,1
+Georgia Tech,P5,QB,0,5
+Georgia Tech,P5,RB,0,5
+Georgia Tech,P5,S,0,1
+Georgia Tech,P5,TE,2,4
+Georgia Tech,P5,WR,0,11
+Georgia Tech,fcs,DB,1,1
+Georgia Tech,fcs,TE,1,1
+Houston,G5,DB,3,3
+Houston,G5,DL,4,4
+Houston,G5,LB,3,3
+Houston,G5,LS,1,1
+Houston,G5,OL,1,1
+Houston,G5,QB,2,2
+Houston,G5,WR,2,2
+Houston,P5,DB,4,12
+Houston,P5,DE,0,2
+Houston,P5,DL,0,7
+Houston,P5,LB,1,8
+Houston,P5,LS,0,1
+Houston,P5,OL,3,9
+Houston,P5,PK,0,2
+Houston,P5,QB,0,5
+Houston,P5,RB,0,6
+Houston,P5,S,0,2
+Houston,P5,TE,2,5
+Houston,P5,WR,1,9
+Houston,fcs,DB,1,1
+Houston,fcs,DL,1,1
+Illinois,G5,DB,1,1
+Illinois,G5,OL,1,1
+Illinois,P5,CB,0,1
+Illinois,P5,DB,1,15
+Illinois,P5,DE,0,1
+Illinois,P5,DL,2,6
+Illinois,P5,LB,0,14
+Illinois,P5,LS,0,2
+Illinois,P5,OL,1,13
+Illinois,P5,P,0,2
+Illinois,P5,PK,1,3
+Illinois,P5,QB,0,5
+Illinois,P5,RB,0,4
+Illinois,P5,TE,0,5
+Illinois,P5,WR,1,10
+Illinois,fcs,DB,1,1
+Illinois,fcs,DL,1,1
+Illinois,fcs,OL,1,1
+Illinois,fcs,TE,1,1
+Indiana,G5,DB,3,3
+Indiana,G5,DL,4,4
+Indiana,G5,LB,3,3
+Indiana,G5,LS,1,1
+Indiana,G5,OL,2,2
+Indiana,G5,PK,1,1
+Indiana,G5,QB,1,1
+Indiana,G5,RB,3,3
+Indiana,G5,TE,1,1
+Indiana,G5,WR,2,2
+Indiana,Other,CB,1,1
+Indiana,P5,CB,0,1
+Indiana,P5,DB,1,13
+Indiana,P5,DL,1,12
+Indiana,P5,LB,0,4
+Indiana,P5,LS,0,1
+Indiana,P5,OL,1,11
+Indiana,P5,P,0,2
+Indiana,P5,PK,0,1
+Indiana,P5,QB,0,2
+Indiana,P5,RB,2,3
+Indiana,P5,TE,0,4
+Indiana,P5,WR,2,11
+Indiana,fcs,DB,1,1
+Iowa,G5,QB,1,1
+Iowa,P5,DB,0,18
+Iowa,P5,DE,0,1
+Iowa,P5,DL,0,13
+Iowa,P5,FB,0,1
+Iowa,P5,LB,0,13
+Iowa,P5,LS,0,1
+Iowa,P5,OL,0,17
+Iowa,P5,PK,0,1
+Iowa,P5,QB,1,3
+Iowa,P5,RB,0,7
+Iowa,P5,TE,0,9
+Iowa,P5,WR,1,11
+Iowa,fcs,OL,1,1
+Iowa State,G5,DE,1,1
+Iowa State,G5,RB,1,1
+Iowa State,G5,WR,1,1
+Iowa State,P5,CB,1,1
+Iowa State,P5,DB,0,18
+Iowa State,P5,DE,0,1
+Iowa State,P5,DL,0,8
+Iowa State,P5,DT,0,2
+Iowa State,P5,LB,0,14
+Iowa State,P5,LS,0,2
+Iowa State,P5,OL,2,17
+Iowa State,P5,P,0,1
+Iowa State,P5,PK,0,3
+Iowa State,P5,QB,0,4
+Iowa State,P5,RB,0,4
+Iowa State,P5,TE,0,9
+Iowa State,P5,WR,0,8
+Iowa State,fcs,LS,1,1
+Iowa State,fcs,OL,1,1
+Iowa State,fcs,WR,1,1
+Kansas,G5,S,1,1
+Kansas,P5,CB,0,2
+Kansas,P5,DB,0,5
+Kansas,P5,DE,0,5
+Kansas,P5,DL,1,3
+Kansas,P5,DT,0,8
+Kansas,P5,LB,0,10
+Kansas,P5,LS,0,2
+Kansas,P5,OL,3,14
+Kansas,P5,P,0,2
+Kansas,P5,PK,0,3
+Kansas,P5,QB,0,5
+Kansas,P5,RB,0,7
+Kansas,P5,S,0,6
+Kansas,P5,TE,1,7
+Kansas,P5,WR,1,13
+Kansas,fcs,DE,1,1
+Kansas,fcs,DT,1,1
+Kansas State,G5,CB,1,1
+Kansas State,G5,LB,1,1
+Kansas State,G5,S,1,1
+Kansas State,P5,CB,0,8
+Kansas State,P5,DB,0,4
+Kansas State,P5,DE,0,7
+Kansas State,P5,DL,0,1
+Kansas State,P5,DT,0,5
+Kansas State,P5,LB,0,11
+Kansas State,P5,LS,1,2
+Kansas State,P5,OL,0,13
+Kansas State,P5,P,0,2
+Kansas State,P5,PK,0,2
+Kansas State,P5,QB,1,3
+Kansas State,P5,RB,1,5
+Kansas State,P5,S,0,9
+Kansas State,P5,TE,0,6
+Kansas State,P5,WR,2,12
+Kansas State,fcs,DE,1,1
+Kansas State,fcs,OL,1,1
+Kansas State,fcs,S,1,1
+Kansas State,fcs,TE,1,1
+Kentucky,G5,QB,1,1
+Kentucky,G5,WR,2,2
+Kentucky,P5,DB,2,13
+Kentucky,P5,DE,0,2
+Kentucky,P5,DL,0,10
+Kentucky,P5,DT,0,2
+Kentucky,P5,LB,1,12
+Kentucky,P5,LS,1,2
+Kentucky,P5,OL,2,13
+Kentucky,P5,P,0,1
+Kentucky,P5,PK,0,1
+Kentucky,P5,QB,2,2
+Kentucky,P5,RB,1,5
+Kentucky,P5,TE,0,5
+Kentucky,P5,WR,0,11
+Kentucky,fcs,P,1,1
+LSU,G5,P,1,1
+LSU,G5,WR,1,1
+LSU,P5,CB,1,4
+LSU,P5,DB,0,1
+LSU,P5,DE,0,5
+LSU,P5,DL,0,2
+LSU,P5,DT,2,3
+LSU,P5,LB,0,8
+LSU,P5,LS,0,3
+LSU,P5,OL,0,11
+LSU,P5,OT,0,1
+LSU,P5,P,0,2
+LSU,P5,PK,0,3
+LSU,P5,QB,1,3
+LSU,P5,RB,0,5
+LSU,P5,S,3,9
+LSU,P5,TE,0,4
+LSU,P5,WR,1,10
+LSU,fcs,RB,1,1
+Louisville,G5,DL,3,3
+Louisville,G5,LB,1,1
+Louisville,G5,OL,2,2
+Louisville,G5,P,1,1
+Louisville,G5,TE,1,1
+Louisville,G5,WR,1,1
+Louisville,P5,DB,5,12
+Louisville,P5,DL,2,10
+Louisville,P5,DT,0,1
+Louisville,P5,LB,1,8
+Louisville,P5,LS,0,2
+Louisville,P5,OL,2,11
+Louisville,P5,P,0,2
+Louisville,P5,PK,0,2
+Louisville,P5,QB,1,6
+Louisville,P5,RB,1,3
+Louisville,P5,S,0,1
+Louisville,P5,TE,2,5
+Louisville,P5,WR,1,10
+Louisville,fcs,DB,1,1
+Louisville,fcs,DL,1,1
+Louisville,fcs,OL,1,1
+Louisville,ii,WR,1,1
+Maryland,G5,DB,1,1
+Maryland,G5,OL,1,1
+Maryland,G5,PK,1,1
+Maryland,P5,CB,0,3
+Maryland,P5,DB,0,15
+Maryland,P5,DL,0,9
+Maryland,P5,LB,0,10
+Maryland,P5,LS,0,1
+Maryland,P5,OL,2,9
+Maryland,P5,P,1,2
+Maryland,P5,PK,1,2
+Maryland,P5,QB,1,5
+Maryland,P5,RB,0,4
+Maryland,P5,TE,0,7
+Maryland,P5,WR,0,14
+Miami,G5,CB,1,1
+Miami,G5,DL,2,2
+Miami,P5,C,1,1
+Miami,P5,CB,0,1
+Miami,P5,DB,3,9
+Miami,P5,DL,3,7
+Miami,P5,DT,0,1
+Miami,P5,LB,1,7
+Miami,P5,LS,1,2
+Miami,P5,OL,0,14
+Miami,P5,P,0,2
+Miami,P5,PK,0,2
+Miami,P5,QB,1,4
+Miami,P5,RB,1,5
+Miami,P5,S,0,1
+Miami,P5,TE,0,4
+Miami,P5,WR,1,9
+Miami,fcs,LB,1,1
+Miami,fcs,QB,1,1
+Michigan,G5,DB,1,1
+Michigan,G5,PK,1,1
+Michigan,P5,DB,2,16
+Michigan,P5,DE,0,4
+Michigan,P5,DL,0,9
+Michigan,P5,EDGE,0,4
+Michigan,P5,LB,1,13
+Michigan,P5,LS,0,3
+Michigan,P5,OL,1,17
+Michigan,P5,P,0,3
+Michigan,P5,PK,0,2
+Michigan,P5,QB,0,5
+Michigan,P5,RB,0,8
+Michigan,P5,S,0,1
+Michigan,P5,TE,0,8
+Michigan,P5,WR,0,10
+Michigan,fcs,DB,1,1
+Michigan,fcs,WR,1,1
+Michigan State,G5,DB,1,1
+Michigan State,G5,DL,2,2
+Michigan State,G5,LB,1,1
+Michigan State,G5,LS,1,1
+Michigan State,G5,P,1,1
+Michigan State,G5,RB,1,1
+Michigan State,P5,DB,4,17
+Michigan State,P5,DL,4,11
+Michigan State,P5,EDGE,1,2
+Michigan State,P5,FB,0,1
+Michigan State,P5,LB,3,9
+Michigan State,P5,OL,1,10
+Michigan State,P5,P,0,1
+Michigan State,P5,PK,0,2
+Michigan State,P5,QB,1,1
+Michigan State,P5,RB,0,2
+Michigan State,P5,TE,1,6
+Michigan State,P5,WR,0,9
+Michigan State,fcs,OL,1,1
+Michigan State,fcs,QB,1,1
+Minnesota,G5,OL,1,1
+Minnesota,G5,RB,1,1
+Minnesota,P5,DB,1,15
+Minnesota,P5,DL,1,16
+Minnesota,P5,LB,0,11
+Minnesota,P5,LS,0,1
+Minnesota,P5,OL,0,14
+Minnesota,P5,P,0,2
+Minnesota,P5,PK,0,2
+Minnesota,P5,QB,1,2
+Minnesota,P5,RB,2,6
+Minnesota,P5,TE,0,7
+Minnesota,P5,WR,2,11
+Minnesota,fcs,DB,1,1
+Minnesota,fcs,QB,1,1
+Mississippi State,G5,CB,1,1
+Mississippi State,G5,DB,1,1
+Mississippi State,G5,OL,2,2
+Mississippi State,G5,P,1,1
+Mississippi State,G5,RB,1,1
+Mississippi State,G5,TE,1,1
+Mississippi State,G5,WR,2,2
+Mississippi State,P5,CB,1,5
+Mississippi State,P5,DB,0,3
+Mississippi State,P5,DL,2,10
+Mississippi State,P5,LB,2,10
+Mississippi State,P5,LS,0,2
+Mississippi State,P5,NT,0,1
+Mississippi State,P5,OL,2,10
+Mississippi State,P5,PK,0,3
+Mississippi State,P5,QB,1,4
+Mississippi State,P5,RB,0,6
+Mississippi State,P5,S,1,8
+Mississippi State,P5,TE,1,4
+Mississippi State,P5,WR,1,6
+Mississippi State,fcs,DL,1,1
+Missouri,G5,DT,1,1
+Missouri,G5,LB,2,2
+Missouri,G5,RB,2,2
+Missouri,P5,CB,1,7
+Missouri,P5,DE,2,5
+Missouri,P5,DL,1,1
+Missouri,P5,DT,1,5
+Missouri,P5,LB,1,8
+Missouri,P5,LS,0,3
+Missouri,P5,OL,2,13
+Missouri,P5,P,0,1
+Missouri,P5,PK,0,2
+Missouri,P5,QB,1,5
+Missouri,P5,RB,0,5
+Missouri,P5,S,0,8
+Missouri,P5,TE,0,4
+Missouri,P5,WR,0,9
+Missouri,fcs,P,1,1
+Missouri,fcs,QB,1,1
+Missouri,fcs,S,2,2
+NC State,G5,LS,1,1
+NC State,G5,QB,1,1
+NC State,G5,S,1,1
+NC State,P5,CB,1,6
+NC State,P5,DB,0,3
+NC State,P5,DE,0,5
+NC State,P5,DL,1,4
+NC State,P5,DT,0,2
+NC State,P5,EDGE,0,1
+NC State,P5,G,0,1
+NC State,P5,LB,0,10
+NC State,P5,LS,0,1
+NC State,P5,OL,2,13
+NC State,P5,OT,0,4
+NC State,P5,P,0,2
+NC State,P5,PK,0,2
+NC State,P5,QB,0,3
+NC State,P5,RB,2,7
+NC State,P5,S,3,7
+NC State,P5,TE,1,4
+NC State,P5,WR,2,10
+NC State,fcs,CB,1,1
+Nebraska,Other,QB,1,1
+Nebraska,P5,CB,0,1
+Nebraska,P5,DB,1,15
+Nebraska,P5,DE,0,2
+Nebraska,P5,DL,0,15
+Nebraska,P5,FB,0,2
+Nebraska,P5,LB,1,16
+Nebraska,P5,LS,0,1
+Nebraska,P5,OL,1,16
+Nebraska,P5,P,0,1
+Nebraska,P5,PK,0,1
+Nebraska,P5,QB,0,1
+Nebraska,P5,RB,1,6
+Nebraska,P5,S,0,2
+Nebraska,P5,TE,0,7
+Nebraska,P5,WR,2,13
+Nebraska,fcs,DB,1,1
+Nebraska,fcs,RB,1,1
+North Carolina,G5,OL,1,1
+North Carolina,P5,DB,1,12
+North Carolina,P5,DE,0,3
+North Carolina,P5,DL,1,10
+North Carolina,P5,DT,0,1
+North Carolina,P5,LB,0,7
+North Carolina,P5,LS,0,2
+North Carolina,P5,OL,2,11
+North Carolina,P5,P,0,1
+North Carolina,P5,PK,0,2
+North Carolina,P5,QB,2,3
+North Carolina,P5,RB,1,4
+North Carolina,P5,S,0,1
+North Carolina,P5,TE,1,7
+North Carolina,P5,WR,0,15
+Northwestern,P5,DB,0,14
+Northwestern,P5,DL,0,14
+Northwestern,P5,LB,1,10
+Northwestern,P5,LS,0,1
+Northwestern,P5,OL,3,12
+Northwestern,P5,P,0,2
+Northwestern,P5,PK,0,3
+Northwestern,P5,QB,1,4
+Northwestern,P5,RB,1,6
+Northwestern,P5,S,0,1
+Northwestern,P5,TE,0,8
+Northwestern,P5,WR,0,7
+Northwestern,fcs,DL,1,1
+Northwestern,fcs,LB,1,1
+Notre Dame,G5,RB,1,1
+Notre Dame,G5,WR,2,2
+Notre Dame,P5,CB,0,5
+Notre Dame,P5,DB,0,1
+Notre Dame,P5,DL,1,16
+Notre Dame,P5,LB,0,7
+Notre Dame,P5,LS,0,2
+Notre Dame,P5,OL,0,13
+Notre Dame,P5,PK,1,4
+Notre Dame,P5,QB,1,3
+Notre Dame,P5,RB,0,5
+Notre Dame,P5,S,2,6
+Notre Dame,P5,TE,0,9
+Notre Dame,P5,WR,2,10
+Notre Dame,fcs,CB,1,1
+Notre Dame,fcs,DL,1,1
+Notre Dame,fcs,P,1,1
+Ohio State,G5,P,1,1
+Ohio State,G5,TE,1,1
+Ohio State,P5,CB,0,7
+Ohio State,P5,DB,1,1
+Ohio State,P5,DE,0,7
+Ohio State,P5,DL,0,6
+Ohio State,P5,DT,0,3
+Ohio State,P5,LB,1,10
+Ohio State,P5,LS,0,3
+Ohio State,P5,OL,1,14
+Ohio State,P5,P,0,1
+Ohio State,P5,PK,0,3
+Ohio State,P5,QB,1,5
+Ohio State,P5,RB,1,4
+Ohio State,P5,S,1,5
+Ohio State,P5,TE,0,6
+Ohio State,P5,WR,0,12
+Ohio State,fcs,WR,1,1
+Oklahoma,G5,DB,1,1
+Oklahoma,G5,DL,1,1
+Oklahoma,G5,OL,1,1
+Oklahoma,G5,QB,2,2
+Oklahoma,P5,CB,0,2
+Oklahoma,P5,DB,1,13
+Oklahoma,P5,DL,1,12
+Oklahoma,P5,LB,0,11
+Oklahoma,P5,LS,0,2
+Oklahoma,P5,OL,4,13
+Oklahoma,P5,P,0,2
+Oklahoma,P5,PK,1,3
+Oklahoma,P5,QB,0,1
+Oklahoma,P5,RB,0,4
+Oklahoma,P5,S,0,1
+Oklahoma,P5,TE,1,6
+Oklahoma,P5,WR,1,12
+Oklahoma,fcs,RB,1,1
+Oklahoma,fcs,TE,1,1
+Oklahoma State,G5,S,2,2
+Oklahoma State,G5,TE,1,1
+Oklahoma State,P5,CB,0,7
+Oklahoma State,P5,DB,1,3
+Oklahoma State,P5,DE,0,7
+Oklahoma State,P5,DT,0,3
+Oklahoma State,P5,FB,0,3
+Oklahoma State,P5,LB,0,12
+Oklahoma State,P5,LS,0,1
+Oklahoma State,P5,NT,0,3
+Oklahoma State,P5,OL,1,21
+Oklahoma State,P5,P,0,2
+Oklahoma State,P5,PK,0,2
+Oklahoma State,P5,QB,0,3
+Oklahoma State,P5,RB,2,6
+Oklahoma State,P5,S,0,11
+Oklahoma State,P5,TE,0,2
+Oklahoma State,P5,WR,2,13
+Oklahoma State,fcs,LS,1,1
+Oklahoma State,fcs,PK,1,1
+Oklahoma State,fcs,WR,1,1
+Ole Miss,G5,DE,1,1
+Ole Miss,G5,OL,1,1
+Ole Miss,G5,RB,1,1
+Ole Miss,G5,S,1,1
+Ole Miss,G5,WR,3,3
+Ole Miss,P5,CB,3,10
+Ole Miss,P5,DB,2,4
+Ole Miss,P5,DE,1,5
+Ole Miss,P5,DL,0,1
+Ole Miss,P5,DT,1,7
+Ole Miss,P5,LB,1,9
+Ole Miss,P5,LS,0,1
+Ole Miss,P5,OL,3,17
+Ole Miss,P5,P,0,2
+Ole Miss,P5,PK,0,1
+Ole Miss,P5,QB,0,4
+Ole Miss,P5,RB,3,8
+Ole Miss,P5,S,0,6
+Ole Miss,P5,TE,1,5
+Ole Miss,P5,WR,2,12
+Ole Miss,fcs,QB,1,1
+Ole Miss,fcs,WR,1,1
+Oregon,G5,DB,1,1
+Oregon,P5,CB,0,1
+Oregon,P5,DB,4,16
+Oregon,P5,DE,0,1
+Oregon,P5,DL,2,7
+Oregon,P5,DT,0,1
+Oregon,P5,LB,0,13
+Oregon,P5,LS,0,2
+Oregon,P5,OL,1,19
+Oregon,P5,P,0,2
+Oregon,P5,PK,1,3
+Oregon,P5,QB,2,4
+Oregon,P5,RB,0,6
+Oregon,P5,S,0,1
+Oregon,P5,TE,0,5
+Oregon,P5,WR,1,8
+Oregon State,G5,DB,1,1
+Oregon State,G5,LB,1,1
+Oregon State,P5,DB,2,14
+Oregon State,P5,DL,3,10
+Oregon State,P5,LB,1,11
+Oregon State,P5,LS,0,3
+Oregon State,P5,OL,2,17
+Oregon State,P5,P,0,3
+Oregon State,P5,PK,0,1
+Oregon State,P5,QB,1,3
+Oregon State,P5,RB,2,4
+Oregon State,P5,S,0,1
+Oregon State,P5,TE,0,4
+Oregon State,P5,WR,1,13
+Oregon State,fcs,DL,1,1
+Oregon State,fcs,LB,1,1
+Oregon State,fcs,QB,2,2
+Penn State,G5,PK,1,1
+Penn State,P5,CB,2,5
+Penn State,P5,DB,0,3
+Penn State,P5,DE,1,8
+Penn State,P5,DL,0,2
+Penn State,P5,DT,0,8
+Penn State,P5,LB,0,11
+Penn State,P5,LS,0,3
+Penn State,P5,OL,1,16
+Penn State,P5,P,0,3
+Penn State,P5,PK,0,2
+Penn State,P5,QB,0,4
+Penn State,P5,RB,0,6
+Penn State,P5,S,0,8
+Penn State,P5,TE,0,6
+Penn State,P5,WR,1,10
+Penn State,fcs,WR,1,1
+Pittsburgh,G5,DB,1,1
+Pittsburgh,G5,LB,1,1
+Pittsburgh,G5,LS,1,1
+Pittsburgh,G5,WR,1,1
+Pittsburgh,P5,CB,0,1
+Pittsburgh,P5,DB,2,13
+Pittsburgh,P5,DE,1,1
+Pittsburgh,P5,DL,2,12
+Pittsburgh,P5,LB,1,11
+Pittsburgh,P5,LS,1,1
+Pittsburgh,P5,OL,1,17
+Pittsburgh,P5,P,0,2
+Pittsburgh,P5,PK,0,2
+Pittsburgh,P5,QB,1,5
+Pittsburgh,P5,RB,0,4
+Pittsburgh,P5,S,0,1
+Pittsburgh,P5,TE,1,5
+Pittsburgh,P5,WR,0,12
+Pittsburgh,fcs,DL,1,1
+Pittsburgh,fcs,RB,1,1
+Pittsburgh,fcs,WR,1,1
+Purdue,G5,OL,2,2
+Purdue,P5,CB,1,2
+Purdue,P5,DB,0,9
+Purdue,P5,DE,2,3
+Purdue,P5,DL,1,7
+Purdue,P5,DT,0,2
+Purdue,P5,EDGE,0,1
+Purdue,P5,FB,0,1
+Purdue,P5,LB,0,5
+Purdue,P5,OL,1,13
+Purdue,P5,P,1,2
+Purdue,P5,PK,1,2
+Purdue,P5,QB,0,5
+Purdue,P5,RB,1,4
+Purdue,P5,S,1,2
+Purdue,P5,TE,0,3
+Purdue,P5,WR,3,12
+Purdue,fcs,DB,1,1
+Purdue,fcs,LS,1,1
+Purdue,fcs,OL,1,1
+Rutgers,G5,OL,1,1
+Rutgers,P5,DB,0,18
+Rutgers,P5,DE,0,1
+Rutgers,P5,DL,1,18
+Rutgers,P5,LB,0,11
+Rutgers,P5,LS,1,3
+Rutgers,P5,OL,0,17
+Rutgers,P5,P,0,1
+Rutgers,P5,PK,0,2
+Rutgers,P5,QB,1,4
+Rutgers,P5,RB,0,6
+Rutgers,P5,S,0,1
+Rutgers,P5,TE,0,4
+Rutgers,P5,WR,1,13
+Rutgers,fcs,WR,1,1
+SMU,G5,LB,1,1
+SMU,G5,S,1,1
+SMU,P5,CB,1,5
+SMU,P5,DB,0,2
+SMU,P5,DE,3,9
+SMU,P5,DL,1,1
+SMU,P5,DT,4,7
+SMU,P5,LB,1,6
+SMU,P5,LS,2,4
+SMU,P5,OL,5,19
+SMU,P5,P,1,3
+SMU,P5,PK,1,2
+SMU,P5,QB,0,4
+SMU,P5,RB,1,6
+SMU,P5,S,1,7
+SMU,P5,TE,1,8
+SMU,P5,WR,1,15
+SMU,fcs,P,1,1
+South Carolina,G5,LB,1,1
+South Carolina,G5,OL,1,1
+South Carolina,G5,RB,1,1
+South Carolina,G5,TE,1,1
+South Carolina,G5,WR,3,3
+South Carolina,P5,DB,1,14
+South Carolina,P5,DE,0,1
+South Carolina,P5,DL,1,3
+South Carolina,P5,DT,1,4
+South Carolina,P5,EDGE,2,2
+South Carolina,P5,LB,1,12
+South Carolina,P5,LS,0,3
+South Carolina,P5,OL,1,13
+South Carolina,P5,P,0,1
+South Carolina,P5,PK,0,4
+South Carolina,P5,QB,2,3
+South Carolina,P5,RB,1,6
+South Carolina,P5,TE,0,6
+South Carolina,P5,WR,1,9
+South Carolina,fcs,DB,1,1
+South Carolina,fcs,RB,1,1
+Stanford,P5,CB,0,4
+Stanford,P5,DB,0,2
+Stanford,P5,DE,0,2
+Stanford,P5,DL,0,7
+Stanford,P5,LB,0,13
+Stanford,P5,LS,0,2
+Stanford,P5,OL,0,11
+Stanford,P5,P,0,2
+Stanford,P5,PK,0,1
+Stanford,P5,QB,0,4
+Stanford,P5,RB,0,6
+Stanford,P5,S,1,5
+Stanford,P5,TE,1,5
+Stanford,P5,WR,0,13
+Stanford,fcs,DL,1,1
+Stanford,fcs,LB,1,1
+Syracuse,G5,DB,1,1
+Syracuse,G5,DL,1,1
+Syracuse,G5,QB,1,1
+Syracuse,G5,WR,1,1
+Syracuse,P5,DB,3,15
+Syracuse,P5,DL,2,9
+Syracuse,P5,FB,0,1
+Syracuse,P5,LB,0,7
+Syracuse,P5,LS,1,3
+Syracuse,P5,OL,1,14
+Syracuse,P5,P,0,1
+Syracuse,P5,PK,0,2
+Syracuse,P5,QB,1,3
+Syracuse,P5,RB,1,3
+Syracuse,P5,TE,0,5
+Syracuse,P5,WR,2,7
+Syracuse,fcs,OL,2,2
+Syracuse,fcs,PK,1,1
+TCU,G5,CB,1,1
+TCU,G5,DB,1,1
+TCU,G5,EDGE,1,1
+TCU,G5,LB,1,1
+TCU,G5,OL,2,2
+TCU,G5,S,2,2
+TCU,G5,WR,1,1
+TCU,P5,CB,1,4
+TCU,P5,DL,2,8
+TCU,P5,DT,0,2
+TCU,P5,EDGE,0,4
+TCU,P5,LB,1,14
+TCU,P5,LS,0,2
+TCU,P5,OL,3,16
+TCU,P5,P,0,1
+TCU,P5,PK,0,1
+TCU,P5,QB,1,3
+TCU,P5,RB,1,7
+TCU,P5,S,1,7
+TCU,P5,TE,2,5
+TCU,P5,WR,1,14
+TCU,fcs,CB,1,1
+Tennessee,G5,DB,2,2
+Tennessee,G5,WR,1,1
+Tennessee,P5,CB,0,1
+Tennessee,P5,DB,2,9
+Tennessee,P5,DL,1,17
+Tennessee,P5,LB,0,8
+Tennessee,P5,LS,0,2
+Tennessee,P5,OL,1,16
+Tennessee,P5,P,0,1
+Tennessee,P5,PK,0,3
+Tennessee,P5,QB,0,4
+Tennessee,P5,RB,0,5
+Tennessee,P5,S,0,2
+Tennessee,P5,TE,2,6
+Tennessee,P5,WR,0,13
+Tennessee,fcs,LB,1,1
+Tennessee,fcs,WR,1,1
+Texas,G5,DB,1,1
+Texas,G5,LB,1,1
+Texas,P5,DB,1,12
+Texas,P5,DE,0,2
+Texas,P5,DL,3,8
+Texas,P5,DT,0,1
+Texas,P5,LB,0,11
+Texas,P5,OL,0,17
+Texas,P5,P,0,1
+Texas,P5,PK,0,3
+Texas,P5,QB,0,4
+Texas,P5,RB,1,5
+Texas,P5,S,0,3
+Texas,P5,TE,1,5
+Texas,P5,WR,3,13
+Texas A&M,G5,DB,2,2
+Texas A&M,G5,DE,1,1
+Texas A&M,G5,S,1,1
+Texas A&M,G5,TE,2,2
+Texas A&M,G5,WR,2,2
+Texas A&M,P5,CB,3,7
+Texas A&M,P5,DB,1,5
+Texas A&M,P5,DE,0,4
+Texas A&M,P5,DL,3,9
+Texas A&M,P5,DT,0,4
+Texas A&M,P5,LB,2,10
+Texas A&M,P5,LS,0,3
+Texas A&M,P5,OL,2,13
+Texas A&M,P5,P,0,2
+Texas A&M,P5,PK,1,3
+Texas A&M,P5,QB,0,5
+Texas A&M,P5,RB,1,8
+Texas A&M,P5,S,0,4
+Texas A&M,P5,TE,1,6
+Texas A&M,P5,WR,2,12
+Texas A&M,fcs,CB,1,1
+Texas Tech,G5,DL,2,2
+Texas Tech,G5,OL,3,3
+Texas Tech,P5,CB,0,1
+Texas Tech,P5,DB,2,19
+Texas Tech,P5,DE,0,1
+Texas Tech,P5,DL,0,8
+Texas Tech,P5,EDGE,0,1
+Texas Tech,P5,LB,0,15
+Texas Tech,P5,LS,0,1
+Texas Tech,P5,OL,1,13
+Texas Tech,P5,PK,0,2
+Texas Tech,P5,QB,0,3
+Texas Tech,P5,RB,0,3
+Texas Tech,P5,TE,2,5
+Texas Tech,P5,WR,2,12
+Texas Tech,fcs,P,1,1
+Texas Tech,fcs,TE,1,1
+UCF,G5,DB,2,2
+UCF,G5,LS,1,1
+UCF,G5,OL,2,2
+UCF,G5,RB,1,1
+UCF,G5,WR,1,1
+UCF,P5,CB,1,1
+UCF,P5,DB,2,12
+UCF,P5,DE,0,1
+UCF,P5,DL,0,3
+UCF,P5,DT,0,5
+UCF,P5,EDGE,1,5
+UCF,P5,LB,3,9
+UCF,P5,LS,0,2
+UCF,P5,OL,0,13
+UCF,P5,P,0,2
+UCF,P5,PK,0,2
+UCF,P5,QB,2,5
+UCF,P5,RB,1,5
+UCF,P5,S,1,1
+UCF,P5,TE,1,5
+UCF,P5,WR,1,8
+UCF,fcs,DB,1,1
+UCF,fcs,DE,1,1
+UCF,fcs,LB,1,1
+UCF,fcs,OL,1,1
+UCF,fcs,TE,1,1
+UCF,ii,PK,1,1
+UCLA,G5,DL,1,1
+UCLA,G5,FB,1,1
+UCLA,G5,LS,1,1
+UCLA,G5,OL,1,1
+UCLA,P5,CB,0,1
+UCLA,P5,DB,4,15
+UCLA,P5,DE,1,1
+UCLA,P5,DL,1,11
+UCLA,P5,DT,0,1
+UCLA,P5,LB,0,11
+UCLA,P5,LS,0,2
+UCLA,P5,OL,3,17
+UCLA,P5,P,0,1
+UCLA,P5,PK,1,3
+UCLA,P5,QB,1,5
+UCLA,P5,RB,2,8
+UCLA,P5,S,0,1
+UCLA,P5,TE,1,7
+UCLA,P5,WR,1,9
+UCLA,fcs,DL,1,1
+UCLA,fcs,LB,1,1
+UCLA,fcs,P,1,1
+UConn,G5,CB,1,1
+UConn,G5,DB,2,2
+UConn,G5,DL,1,1
+UConn,G5,LB,4,4
+UConn,G5,OL,1,1
+UConn,G5,RB,1,1
+UConn,G5,WR,1,1
+UConn,P5,DB,2,15
+UConn,P5,DE,0,1
+UConn,P5,DL,2,12
+UConn,P5,LB,0,6
+UConn,P5,LS,1,2
+UConn,P5,OL,2,15
+UConn,P5,P,0,1
+UConn,P5,PK,1,2
+UConn,P5,QB,1,3
+UConn,P5,RB,0,5
+UConn,P5,TE,0,4
+UConn,P5,WR,3,12
+UConn,fcs,DL,1,1
+UConn,fcs,P,1,1
+UConn,fcs,RB,2,2
+UConn,fcs,WR,2,2
+USC,G5,DT,1,1
+USC,G5,PK,1,1
+USC,G5,QB,2,2
+USC,G5,WR,1,1
+USC,P5,CB,3,7
+USC,P5,DE,0,5
+USC,P5,DL,0,2
+USC,P5,DT,1,3
+USC,P5,LB,1,9
+USC,P5,LS,1,1
+USC,P5,OL,0,11
+USC,P5,P,0,1
+USC,P5,PK,0,3
+USC,P5,QB,0,3
+USC,P5,RB,1,3
+USC,P5,S,2,5
+USC,P5,TE,0,4
+USC,P5,WR,2,9
+Utah,G5,DE,1,1
+Utah,P5,CB,0,6
+Utah,P5,DB,2,4
+Utah,P5,DE,1,4
+Utah,P5,DL,0,3
+Utah,P5,DT,1,7
+Utah,P5,LB,0,8
+Utah,P5,LS,0,2
+Utah,P5,OL,0,14
+Utah,P5,P,0,1
+Utah,P5,PK,0,2
+Utah,P5,QB,0,3
+Utah,P5,RB,0,6
+Utah,P5,S,1,5
+Utah,P5,TE,1,8
+Utah,P5,WR,3,12
+Utah,fcs,QB,1,1
+Utah,fcs,RB,1,1
+Vanderbilt,G5,CB,1,1
+Vanderbilt,G5,DL,1,1
+Vanderbilt,G5,LB,1,1
+Vanderbilt,G5,OL,2,2
+Vanderbilt,G5,QB,2,2
+Vanderbilt,G5,RB,1,1
+Vanderbilt,G5,TE,1,1
+Vanderbilt,G5,WR,1,1
+Vanderbilt,P5,CB,0,5
+Vanderbilt,P5,DE,0,2
+Vanderbilt,P5,DL,2,9
+Vanderbilt,P5,DT,0,2
+Vanderbilt,P5,EDGE,0,1
+Vanderbilt,P5,LB,1,9
+Vanderbilt,P5,LS,0,1
+Vanderbilt,P5,OL,2,15
+Vanderbilt,P5,P,1,2
+Vanderbilt,P5,PK,0,3
+Vanderbilt,P5,QB,0,3
+Vanderbilt,P5,RB,1,6
+Vanderbilt,P5,S,0,7
+Vanderbilt,P5,TE,0,3
+Vanderbilt,P5,WR,3,11
+Vanderbilt,fcs,CB,1,1
+Vanderbilt,fcs,LS,1,1
+Vanderbilt,fcs,TE,1,1
+Virginia,G5,DB,2,2
+Virginia,G5,LS,1,1
+Virginia,G5,QB,1,1
+Virginia,G5,WR,1,1
+Virginia,P5,C,0,2
+Virginia,P5,CB,0,5
+Virginia,P5,DB,0,1
+Virginia,P5,DE,0,8
+Virginia,P5,DL,0,4
+Virginia,P5,DT,0,7
+Virginia,P5,G,0,1
+Virginia,P5,LB,1,11
+Virginia,P5,LS,0,1
+Virginia,P5,OL,1,13
+Virginia,P5,OT,0,2
+Virginia,P5,P,0,2
+Virginia,P5,PK,0,2
+Virginia,P5,QB,0,4
+Virginia,P5,RB,0,7
+Virginia,P5,S,0,5
+Virginia,P5,TE,1,7
+Virginia,P5,WR,2,13
+Virginia,fcs,CB,1,1
+Virginia,fcs,DB,1,1
+Virginia,fcs,OL,1,1
+Virginia,fcs,TE,1,1
+Virginia Tech,G5,DL,1,1
+Virginia Tech,G5,LB,1,1
+Virginia Tech,G5,LS,1,1
+Virginia Tech,G5,OL,1,1
+Virginia Tech,P5,CB,0,6
+Virginia Tech,P5,DB,0,3
+Virginia Tech,P5,DL,3,16
+Virginia Tech,P5,LB,1,14
+Virginia Tech,P5,LS,0,2
+Virginia Tech,P5,OL,0,14
+Virginia Tech,P5,P,0,2
+Virginia Tech,P5,PK,0,2
+Virginia Tech,P5,QB,1,5
+Virginia Tech,P5,RB,0,4
+Virginia Tech,P5,S,0,5
+Virginia Tech,P5,TE,0,7
+Virginia Tech,P5,WR,0,11
+Wake Forest,G5,DB,1,1
+Wake Forest,G5,QB,1,1
+Wake Forest,P5,DB,1,15
+Wake Forest,P5,DL,0,15
+Wake Forest,P5,LB,0,6
+Wake Forest,P5,LS,0,1
+Wake Forest,P5,OL,0,17
+Wake Forest,P5,OT,0,1
+Wake Forest,P5,P,0,1
+Wake Forest,P5,PK,0,4
+Wake Forest,P5,QB,0,4
+Wake Forest,P5,RB,0,5
+Wake Forest,P5,TE,0,8
+Wake Forest,P5,WR,0,12
+Wake Forest,fcs,DL,1,1
+Wake Forest,fcs,LB,1,1
+Wake Forest,fcs,OL,1,1
+Washington,G5,LB,1,1
+Washington,G5,OL,1,1
+Washington,G5,TE,1,1
+Washington,P5,CB,2,8
+Washington,P5,DB,0,2
+Washington,P5,DE,0,1
+Washington,P5,DL,2,8
+Washington,P5,EDGE,1,6
+Washington,P5,LB,3,9
+Washington,P5,LS,1,2
+Washington,P5,OL,2,11
+Washington,P5,P,0,3
+Washington,P5,PK,0,1
+Washington,P5,QB,1,2
+Washington,P5,RB,1,5
+Washington,P5,S,1,7
+Washington,P5,TE,0,3
+Washington,P5,WR,2,9
+Washington,fcs,DL,1,1
+Washington,fcs,DT,1,1
+Washington,fcs,OL,1,1
+Washington,fcs,QB,1,1
+Washington,fcs,S,1,1
+Washington State,G5,DB,2,2
+Washington State,G5,LS,1,1
+Washington State,G5,WR,1,1
+Washington State,P5,CB,0,3
+Washington State,P5,DB,0,9
+Washington State,P5,DE,0,6
+Washington State,P5,DL,0,3
+Washington State,P5,DT,0,2
+Washington State,P5,EDGE,0,3
+Washington State,P5,LB,2,5
+Washington State,P5,LS,1,2
+Washington State,P5,OL,0,15
+Washington State,P5,P,0,1
+Washington State,P5,PK,0,1
+Washington State,P5,QB,0,2
+Washington State,P5,RB,0,5
+Washington State,P5,S,0,3
+Washington State,P5,TE,0,7
+Washington State,P5,WR,1,10
+Washington State,fcs,EDGE,1,1
+Washington State,fcs,LB,1,1
+Washington State,fcs,OL,1,1
+Washington State,fcs,QB,1,1
+Washington State,fcs,WR,1,1
+West Virginia,G5,CB,1,1
+West Virginia,G5,DB,1,1
+West Virginia,G5,DL,1,1
+West Virginia,G5,OL,1,1
+West Virginia,G5,S,1,1
+West Virginia,P5,CB,1,3
+West Virginia,P5,DB,0,3
+West Virginia,P5,DE,0,1
+West Virginia,P5,DL,0,12
+West Virginia,P5,DT,0,1
+West Virginia,P5,LB,1,10
+West Virginia,P5,LS,0,2
+West Virginia,P5,OL,0,11
+West Virginia,P5,P,0,4
+West Virginia,P5,PK,0,3
+West Virginia,P5,QB,1,5
+West Virginia,P5,RB,0,4
+West Virginia,P5,S,1,6
+West Virginia,P5,TE,0,6
+West Virginia,P5,WR,2,9
+West Virginia,fcs,DB,1,1
+West Virginia,fcs,LB,1,1
+Wisconsin,G5,CB,1,1
+Wisconsin,P5,CB,0,5
+Wisconsin,P5,DB,0,3
+Wisconsin,P5,DL,0,7
+Wisconsin,P5,LB,4,12
+Wisconsin,P5,LS,1,2
+Wisconsin,P5,OL,2,14
+Wisconsin,P5,P,0,2
+Wisconsin,P5,PK,0,3
+Wisconsin,P5,QB,1,3
+Wisconsin,P5,RB,1,6
+Wisconsin,P5,S,0,7
+Wisconsin,P5,TE,1,5
+Wisconsin,P5,WR,2,14
+Wisconsin,fcs,DL,2,2
+Wisconsin,fcs,LB,1,1
+Wisconsin,fcs,PK,1,1

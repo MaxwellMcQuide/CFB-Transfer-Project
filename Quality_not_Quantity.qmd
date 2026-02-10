@@ -1,0 +1,76 @@
+---
+title: "Quality_not_Quantity"
+format: html
+---
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+transfer_portal <- read_csv("Data/CFB_transfer_portal.csv") %>%
+  rename(transfer_rating = points)
+recruiting <- read_csv("Data/CFB_recruiting_ranks.csv") %>%
+  rename(recruiting_rating = `4yr_recruiting`)
+ratings <- read_csv("Data/CFB_ratings.csv")
+```
+
+```{r}
+team_merge <- left_join(transfer_portal, recruiting, by = c('team', 'year'))
+team_merge <- left_join(team_merge, ratings, by = c('team', 'year'))
+
+team_merge <- team_merge %>%
+  mutate(`sp+_change` = `sp+` - `sp+_lag`,
+         fpi_change = fpi - fpi_lag)
+
+visual_df <- team_merge %>%
+  select(team, year, transfer_rating, recruiting_rating, 
+         `sp+`, fpi, `sp+_change`, fpi_change)
+```
+
+```{r}
+visual_df %>%
+  arrange(team, year)
+```
+
+```{r}
+visual_df %>%
+  ggplot(aes(x = transfer_rating, 
+             y = `sp+`,
+             color = as.factor(year))) +
+  geom_point() +
+  labs(x = 'Transfer Rating',
+       y = 'SP+',
+       title = 'Performance by Recruiting') +
+  theme_classic()
+```
+
+```{r}
+visual_df %>%
+  ggplot(aes(x = recruiting_rating, 
+             y = `sp+`,
+             color = as.factor(year))) +
+  geom_point() +
+  labs(x = 'Recruiting Rating',
+       y = 'SP+',
+       title = 'Performance by Recruiting') +
+  theme_classic()
+```
+
+```{r}
+visual_df %>%
+  # filter(year == 2023) %>%
+  ggplot(aes(x = transfer_rating, 
+             y = `fpi_change`,
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(x = 'Transfer Rating',
+       y = 'fpi_change',
+       title = 'Performance by Recruiting') +
+  theme_classic()
+```
+
+```{r}
+
+```

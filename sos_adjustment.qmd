@@ -1,0 +1,78 @@
+---
+title: "Visualizatons"
+format: html
+editor: visual
+---
+
+```{r}
+library(tidyverse)
+```
+
+Regressing SP+ on adjusted success rate to solve for a reasonable alpha
+
+```{r}
+ratings <- read_csv("Data/CFB_ratings.csv")
+adv_stats <- read_csv("Data/CFB_adv_stats.csv")
+```
+
+```{r}
+ratings
+```
+
+```{r}
+ratings <- ratings %>%
+  group_by(year) %>%
+  mutate(sos_pct = 1 - ((sos - 1) / (max(sos) - 1))) %>%
+  ungroup()
+
+ratings
+```
+
+```{r}
+sos_merge <- adv_stats %>%
+  left_join(ratings %>%
+              select(team, year, `sp+_offense`, 
+                     `sp+_defense`,sos_pct),
+            by = c('team','year')) %>%
+  mutate(off_interaction = off_total_success_rate*(sos_pct-0.5),
+         def_interaction = -def_total_success_rate*(sos_pct-0.5))
+
+sos_merge
+```
+
+### Offense
+
+```{r}
+model_off <- sos_merge %>%
+  lm(`sp+_offense` ~ off_total_success_rate + off_interaction, data = .)
+
+summary(model_off)
+
+beta_raw_off <- coef(model_off)["off_total_success_rate"]
+beta_interaction_off <- coef(model_off)["off_interaction"]
+
+optimal_alpha_off <- beta_interaction_off / beta_raw_off
+
+cat("Optimal alpha:", optimal_alpha_off, "\n")
+```
+
+I don't fully understand this derivation, and it's worth looking at the equation a bit more. However, I think it justifies that alpha should be around 0.05 to make the proper strength of schedule adjustment. Now, I will calculate this for defense to double check
+
+### Defense
+
+```{r}
+
+model_def <- sos_merge %>%
+  lm(`sp+_defense` ~ def_total_success_rate + def_interaction, data = .)
+
+summary(model_def)
+
+beta_raw_def <- coef(model_def)["def_total_success_rate"]
+beta_interaction_def <- coef(model_def)["def_interaction"]
+
+optimal_alpha_def <- beta_interaction_def / beta_raw_def
+
+cat("Optimal alpha:", optimal_alpha_def, "\n")
+```
+
+This one increases the alpha to .1, which I'm fine running with.

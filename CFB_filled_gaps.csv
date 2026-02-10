@@ -1,0 +1,214 @@
+year,team,off_pass_sr_pct_rank_filled_gap,off_pass_exp_pct_rank_filled_gap,off_rush_sr_pct_rank_filled_gap,off_rush_exp_pct_rank_filled_gap,off_havoc_pct_rank_filled_gap,def_pass_sr_pct_rank_filled_gap,def_pass_exp_pct_rank_filled_gap,def_rush_sr_pct_rank_filled_gap,def_rush_exp_pct_rank_filled_gap,def_havoc_pct_rank_filled_gap
+2023,Alabama,False,False,False,False,False,False,False,False,False,False
+2023,Arizona,False,False,False,False,False,True,False,True,True,True
+2023,Arizona State,True,True,True,True,True,True,True,True,True,True
+2023,Arkansas,True,True,False,False,False,True,True,True,True,True
+2023,Auburn,True,True,True,True,True,True,False,True,True,True
+2023,BYU,True,True,True,True,True,True,True,True,True,True
+2023,Baylor,True,True,True,True,False,False,False,True,False,True
+2023,Boston College,False,False,True,True,False,False,True,False,False,False
+2023,California,True,True,True,True,False,True,True,False,False,False
+2023,Cincinnati,True,True,True,True,True,True,True,True,True,True
+2023,Clemson,False,False,False,False,False,False,False,False,False,False
+2023,Colorado,True,True,True,True,True,True,True,True,True,True
+2023,Duke,False,False,True,True,True,True,True,False,False,False
+2023,Florida,False,False,True,True,True,True,False,True,True,True
+2023,Florida State,False,False,False,False,True,False,False,True,False,False
+2023,Georgia,False,False,False,False,False,False,False,False,False,False
+2023,Georgia Tech,True,True,True,True,True,False,False,True,True,True
+2023,Houston,True,True,True,True,True,True,True,False,True,True
+2023,Illinois,False,False,False,False,False,False,True,False,False,False
+2023,Indiana,True,True,True,True,True,True,True,True,True,True
+2023,Iowa,True,True,False,False,False,False,False,False,False,False
+2023,Iowa State,False,False,False,False,False,False,False,False,False,False
+2023,Kansas,False,False,True,True,True,False,False,True,True,True
+2023,Kansas State,False,False,False,False,False,False,False,False,False,False
+2023,Kentucky,False,False,True,True,True,False,False,False,False,True
+2023,LSU,False,False,False,False,False,True,True,True,True,True
+2023,Louisville,True,True,True,True,True,True,True,True,True,False
+2023,Maryland,False,False,True,True,True,False,False,False,False,False
+2023,Miami,False,False,True,True,True,True,True,True,True,True
+2023,Michigan,False,False,False,False,True,False,False,False,False,False
+2023,Michigan State,True,False,False,False,False,True,True,True,True,True
+2023,Minnesota,False,False,False,False,False,True,True,False,True,True
+2023,Mississippi State,True,False,False,False,False,True,True,False,False,False
+2023,Missouri,False,True,False,False,False,False,True,False,True,False
+2023,NC State,False,True,False,False,False,False,False,False,False,False
+2023,Nebraska,True,True,True,False,True,False,False,False,False,False
+2023,North Carolina,False,False,False,False,False,True,True,False,False,False
+2023,Northwestern,False,True,False,False,False,False,False,True,False,False
+2023,Notre Dame,False,False,False,False,False,False,False,False,True,False
+2023,Ohio State,False,False,False,False,False,False,True,False,False,False
+2023,Oklahoma,True,True,False,False,True,False,False,True,True,False
+2023,Oklahoma State,False,False,False,False,False,False,False,False,False,True
+2023,Ole Miss,True,True,True,True,False,True,True,True,True,True
+2023,Oregon,True,True,False,False,True,True,True,False,False,True
+2023,Oregon State,False,False,False,False,False,False,False,True,True,False
+2023,Penn State,False,False,False,False,False,False,False,False,False,False
+2023,Pittsburgh,True,True,False,False,False,False,False,False,False,False
+2023,Purdue,False,False,True,True,True,True,True,False,True,False
+2023,Rutgers,False,False,False,False,False,False,False,False,False,False
+2023,SMU,True,True,True,True,True,True,True,True,True,True
+2023,South Carolina,True,False,True,True,True,False,False,True,True,True
+2023,Stanford,False,False,True,True,True,False,False,False,False,True
+2023,Syracuse,False,False,False,False,False,False,True,False,False,False
+2023,TCU,True,True,True,True,True,False,False,False,False,False
+2023,Tennessee,False,False,False,False,False,False,False,False,False,True
+2023,Texas,False,False,False,False,False,False,False,False,False,False
+2023,Texas A&M,False,False,True,True,False,True,True,False,False,False
+2023,Texas Tech,False,False,False,False,False,False,True,False,False,False
+2023,UCF,True,True,True,True,True,True,True,True,False,True
+2023,UCLA,True,True,True,True,True,False,False,False,False,False
+2023,UConn,True,True,False,False,False,True,True,True,True,True
+2023,USC,False,False,True,True,True,True,False,True,True,True
+2023,Utah,True,False,False,False,False,False,False,False,False,False
+2023,Vanderbilt,False,False,False,False,False,False,False,True,True,True
+2023,Virginia,False,False,True,True,True,False,False,False,False,False
+2023,Virginia Tech,True,True,False,False,False,False,False,False,False,False
+2023,Wake Forest,False,False,False,False,False,False,False,False,False,False
+2023,Washington,False,False,False,False,False,True,False,False,False,False
+2023,Washington State,False,True,False,False,False,False,False,True,True,True
+2023,West Virginia,True,True,False,False,False,True,True,True,True,False
+2023,Wisconsin,True,True,True,True,True,False,False,False,False,False
+2024,Alabama,False,False,False,False,False,False,True,False,False,False
+2024,Arizona,False,False,True,True,True,True,True,True,True,True
+2024,Arizona State,True,True,True,True,True,True,True,True,True,True
+2024,Arkansas,True,True,True,True,True,True,True,False,False,True
+2024,Auburn,False,False,False,False,False,False,False,True,True,True
+2024,BYU,False,True,False,False,False,False,False,False,False,False
+2024,Baylor,True,True,True,True,True,False,False,True,False,True
+2024,Boston College,False,False,False,False,False,False,True,False,False,False
+2024,California,True,True,True,True,True,True,False,True,True,True
+2024,Cincinnati,True,True,False,False,False,True,True,True,True,True
+2024,Clemson,False,False,False,False,False,False,False,False,False,False
+2024,Colorado,True,True,True,True,True,True,True,True,True,True
+2024,Duke,False,False,True,True,True,True,False,True,False,True
+2024,Florida,False,False,False,False,False,True,True,False,False,False
+2024,Florida State,False,False,True,True,True,False,False,True,True,True
+2024,Georgia,True,False,False,False,False,False,False,False,False,False
+2024,Georgia Tech,False,False,False,False,False,True,True,True,True,True
+2024,Houston,True,True,True,True,True,True,True,True,True,True
+2024,Illinois,False,False,False,False,True,False,False,False,False,False
+2024,Indiana,True,True,True,True,True,True,True,True,True,True
+2024,Iowa,False,True,False,False,False,False,False,False,False,False
+2024,Iowa State,False,False,False,False,True,False,False,False,False,False
+2024,Kansas,False,False,False,False,True,False,False,False,False,False
+2024,Kansas State,False,False,False,False,False,False,False,False,False,False
+2024,Kentucky,True,True,False,False,False,False,False,False,False,False
+2024,LSU,False,True,False,False,False,False,True,False,False,False
+2024,Louisville,True,True,True,True,True,True,True,True,True,True
+2024,Maryland,False,False,False,False,True,False,False,False,False,False
+2024,Miami,False,False,False,False,False,True,True,True,True,True
+2024,Michigan,False,False,False,False,False,False,False,False,False,False
+2024,Michigan State,False,False,False,False,False,True,True,True,True,True
+2024,Minnesota,True,True,True,True,False,False,False,False,False,False
+2024,Mississippi State,True,True,True,True,True,True,True,True,True,True
+2024,Missouri,False,False,True,True,False,True,False,True,True,True
+2024,NC State,False,False,False,False,False,True,True,False,True,False
+2024,Nebraska,False,False,False,False,False,False,False,False,False,False
+2024,North Carolina,False,False,True,True,True,False,False,False,False,False
+2024,Northwestern,False,False,True,True,True,False,False,False,False,True
+2024,Notre Dame,True,True,False,False,False,False,False,False,False,False
+2024,Ohio State,False,False,False,False,False,False,False,False,False,False
+2024,Oklahoma,True,False,True,True,True,False,False,False,False,False
+2024,Oklahoma State,False,False,False,False,False,False,False,False,False,False
+2024,Ole Miss,True,True,True,True,True,True,True,False,False,True
+2024,Oregon,False,True,False,False,False,False,True,False,False,False
+2024,Oregon State,False,True,True,True,False,True,False,True,True,True
+2024,Penn State,False,False,False,False,False,False,False,False,False,False
+2024,Pittsburgh,False,False,False,False,False,False,False,True,True,True
+2024,Purdue,False,False,True,True,True,False,False,False,False,False
+2024,Rutgers,False,False,False,False,False,False,False,False,False,False
+2024,SMU,False,False,True,True,True,True,False,True,True,True
+2024,South Carolina,True,True,True,True,False,False,False,True,True,True
+2024,Stanford,False,False,False,False,False,False,False,False,False,False
+2024,Syracuse,True,True,True,True,True,False,True,False,False,False
+2024,TCU,True,False,True,True,True,True,True,True,True,False
+2024,Tennessee,False,False,False,False,False,False,True,False,False,False
+2024,Texas,False,False,False,False,False,False,False,False,False,False
+2024,Texas A&M,True,True,False,False,False,True,True,True,True,False
+2024,Texas Tech,True,False,True,True,True,False,False,False,False,False
+2024,UCF,True,True,True,True,True,True,True,True,True,True
+2024,UCLA,False,False,True,True,True,False,True,True,False,True
+2024,UConn,True,True,True,True,True,True,True,True,True,True
+2024,USC,True,True,False,False,False,True,True,False,False,False
+2024,Utah,True,True,False,False,False,False,False,False,False,False
+2024,Vanderbilt,True,True,True,True,True,False,False,True,True,False
+2024,Virginia,True,True,False,False,False,True,True,False,False,False
+2024,Virginia Tech,False,False,False,False,False,False,False,True,True,False
+2024,Wake Forest,False,False,False,False,False,False,False,False,False,False
+2024,Washington,True,True,True,True,True,True,False,True,True,True
+2024,Washington State,False,True,False,False,False,True,False,False,True,True
+2024,West Virginia,False,False,False,False,False,True,True,False,False,False
+2024,Wisconsin,True,False,False,False,False,True,False,True,True,True
+2025,Alabama,False,False,False,False,False,False,False,False,False,False
+2025,Arizona,True,True,True,True,True,True,True,True,True,False
+2025,Arizona State,False,False,True,True,True,False,False,False,False,False
+2025,Arkansas,True,True,True,True,True,True,True,True,True,False
+2025,Auburn,True,True,False,False,False,True,False,True,False,True
+2025,BYU,False,False,False,False,False,False,False,True,False,True
+2025,Baylor,True,True,False,False,False,True,True,True,True,True
+2025,Boston College,False,False,False,False,False,False,False,False,True,False
+2025,California,True,True,True,True,True,True,True,True,True,True
+2025,Cincinnati,True,True,False,False,False,False,True,False,False,False
+2025,Clemson,False,False,False,False,False,False,False,False,False,False
+2025,Colorado,False,True,True,True,True,True,True,True,True,True
+2025,Duke,True,True,False,False,False,False,False,False,False,False
+2025,Florida,False,False,False,False,False,False,False,False,False,False
+2025,Florida State,True,True,True,True,True,False,False,True,True,True
+2025,Georgia,False,False,False,False,False,False,False,False,False,False
+2025,Georgia Tech,False,False,False,False,False,True,True,True,True,True
+2025,Houston,False,False,True,True,True,True,True,False,False,True
+2025,Illinois,False,False,False,False,False,False,False,False,False,False
+2025,Indiana,True,True,True,True,True,False,True,False,False,False
+2025,Iowa,False,False,False,False,False,False,False,False,False,False
+2025,Iowa State,False,False,False,False,False,False,False,False,False,False
+2025,Kansas,True,True,False,False,True,True,True,True,True,True
+2025,Kansas State,False,False,True,True,True,False,False,False,False,False
+2025,Kentucky,True,True,True,True,True,False,False,True,True,True
+2025,LSU,True,False,False,False,False,False,True,False,False,False
+2025,Louisville,True,True,True,True,True,True,True,True,True,False
+2025,Maryland,False,False,False,False,False,False,False,True,True,False
+2025,Miami,True,False,False,False,False,True,True,False,False,False
+2025,Michigan,False,False,False,False,False,False,False,False,False,False
+2025,Michigan State,False,False,False,False,False,True,True,False,False,True
+2025,Minnesota,True,True,True,True,True,False,False,False,False,False
+2025,Mississippi State,True,True,True,True,True,True,False,True,True,True
+2025,Missouri,False,False,True,True,True,True,True,False,False,False
+2025,NC State,False,False,False,False,False,True,False,False,False,True
+2025,Nebraska,False,False,False,False,False,False,False,False,False,False
+2025,North Carolina,True,True,True,True,True,True,True,True,True,True
+2025,Northwestern,False,True,False,False,True,False,False,False,False,True
+2025,Notre Dame,False,False,False,False,False,False,False,False,False,False
+2025,Ohio State,False,False,True,True,False,False,False,False,False,False
+2025,Oklahoma,True,True,False,False,False,False,False,False,False,False
+2025,Oklahoma State,True,True,True,True,True,True,True,True,True,True
+2025,Ole Miss,True,True,True,True,True,True,True,True,True,True
+2025,Oregon,False,False,False,False,False,False,False,False,False,False
+2025,Oregon State,False,False,False,False,True,False,False,False,False,False
+2025,Penn State,False,False,False,False,False,False,False,False,False,False
+2025,Pittsburgh,False,False,False,False,False,False,False,False,False,False
+2025,Purdue,True,True,True,True,True,True,True,True,True,True
+2025,Rutgers,False,False,False,False,False,False,False,False,False,False
+2025,SMU,False,False,True,True,False,False,False,True,False,True
+2025,South Carolina,False,False,False,False,False,False,False,True,True,True
+2025,Stanford,True,True,True,True,True,False,False,False,False,False
+2025,Syracuse,False,False,True,True,True,False,False,False,False,False
+2025,TCU,False,False,False,False,False,False,False,False,False,False
+2025,Tennessee,False,False,False,False,False,False,False,False,False,False
+2025,Texas,False,False,False,False,False,False,False,True,True,False
+2025,Texas A&M,True,False,False,False,False,False,False,False,False,False
+2025,Texas Tech,False,False,False,False,False,False,True,False,False,False
+2025,UCF,True,True,False,False,True,True,True,True,True,True
+2025,UCLA,True,True,True,True,True,True,True,True,True,True
+2025,UConn,True,True,False,False,False,True,True,True,True,True
+2025,USC,False,False,False,False,False,True,True,False,True,False
+2025,Utah,True,True,True,True,False,False,True,False,False,False
+2025,Vanderbilt,False,False,True,True,True,False,False,False,False,False
+2025,Virginia,False,True,True,True,True,True,True,True,False,True
+2025,Virginia Tech,False,False,True,True,True,True,True,True,True,False
+2025,Wake Forest,True,True,True,True,True,True,True,True,True,True
+2025,Washington,False,False,False,False,False,True,False,True,True,True
+2025,Washington State,False,False,False,False,False,True,True,True,True,True
+2025,West Virginia,True,True,True,True,True,True,True,True,True,True
+2025,Wisconsin,True,True,False,False,False,True,False,True,True,True

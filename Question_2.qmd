@@ -1,0 +1,115 @@
+---
+title: "Question_2"
+format: html
+---
+
+```{r}
+library(tidyverse)
+library(ggimage)
+library(ggthemes)
+
+gaps <- read.csv("Data/CFB_gap_filling.csv")
+
+gaps
+```
+
+```{r}
+off_gap_fills <- gaps %>%
+  mutate(worst_off_category = fct_relevel(worst_off_category, "adj_off_pass_success_rate", "adj_off_pass_explosiveness", "adj_off_rush_success_rate", "adj_off_rush_explosiveness", "adj_off_havoc_front_seven")) %>%
+  ggplot(aes(y = off_improvement,
+             x = filled_off_gap,
+             fill = filled_off_gap)) +
+  geom_boxplot() +
+  facet_wrap(~ worst_off_category,
+             nrow = 1,
+             strip.position = "bottom",
+             labeller = labeller(worst_off_category = c(
+               "adj_off_pass_success_rate" = "Passing\nSuccess Rate",
+               "adj_off_pass_explosiveness" = "Passing\nExplosiveness",
+               "adj_off_rush_success_rate" = "Rushing\nSuccess Rate",
+               "adj_off_rush_explosiveness" = "Rushing\nExplosiveness",
+               "adj_off_havoc_front_seven" = "Front 7\nHavoc Rate"))) +
+  labs(title = "Gap Filling by Portal vs. Internal Development (Offense)",
+       x = NULL, y = "% Improvement", fill = NULL) +
+  scale_fill_discrete(labels = c("True" = "Portal",
+                                 "False" = "Internal Development")) +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.text.x = element_blank(),
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+gaps %>%
+  mutate(worst_off_category = fct_relevel(worst_off_category, 
+                                          "adj_off_rush_success_rate")) %>%
+  lm(off_improvement ~ filled_off_gap*worst_off_category, data = .) %>%
+  summary()
+
+ggsave(filename = "Images/off_gap_fills.png", 
+       plot = off_gap_fills,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+off_gap_fills
+```
+
+```{r}
+def_gap_fills <- gaps %>%
+  mutate(worst_def_category = fct_relevel(worst_def_category, "adj_def_pass_success_rate", "adj_def_pass_explosiveness", "adj_def_rush_success_rate", "adj_def_rush_explosiveness", "adj_def_havoc_front_seven")) %>%
+  ggplot(aes(y = -def_improvement,
+             x = filled_def_gap,
+             fill = filled_def_gap)) +
+  geom_boxplot() +
+  facet_wrap(~ worst_def_category,
+             nrow = 1,
+             strip.position = "bottom",
+             labeller = labeller(worst_def_category = c(
+               "adj_def_pass_success_rate" = "Passing\nSuccess Rate",
+               "adj_def_pass_explosiveness" = "Passing\nExplosiveness",
+               "adj_def_rush_success_rate" = "Rushing\nSuccess Rate",
+               "adj_def_rush_explosiveness" = "Rushing\nExplosiveness",
+               "adj_def_havoc_front_seven" = "Front 7\nHavoc Rate"))) +
+  labs(title = "Gap Filling by Portal vs. Internal Development (Defense)",
+       x = NULL, y = "% Improvement", fill = NULL) +
+  scale_fill_discrete(labels = c("True" = "Portal",
+                                 "False" = "Internal Development")) +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.text.x = element_blank(),
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+
+gaps %>%
+  mutate(worst_def_category = fct_relevel(worst_def_category, 
+                                          "adj_def_rush_success_rate")) %>%
+  lm(-def_improvement ~ filled_def_gap*worst_def_category, data = .) %>%
+  summary()
+
+ggsave(filename = "Images/def_gap_fills.png", 
+       plot = def_gap_fills,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+def_gap_fills
+```
+
+```{r}
+gaps %>%
+  filter(filled_off_gap == "False", 
+         worst_off_category == "adj_off_pass_explosiveness") %>%
+  arrange(desc(off_improvement)) %>%
+  select(year, team, worst_off_category, off_improvement)
+
+gaps %>%
+  filter(filled_def_gap == "True", 
+         worst_def_category != "adj_def_havoc_front_seven") %>%
+  arrange(def_improvement)  %>%
+  select(year, team, worst_def_category, def_improvement)
+```

@@ -1,0 +1,102 @@
+---
+title: "Question_4"
+format: html
+editor: visual
+---
+
+```{r}
+library(tidyverse)
+library(ggimage)
+library(cfbfastR)
+```
+
+```{r}
+QB <- read_csv("Data/QB_top_100.csv") %>%
+    mutate(transfer = ifelse(transfer, 'Transfer', 'Non-Transfer'))
+
+ypa <- QB %>%
+  ggplot(aes(x = YPA, 
+             y = transfer,
+             fill = transfer)) +
+  geom_boxplot() +
+  labs(title = 'YPA Between Transfer and Non-Transfer Quarterbacks',
+       caption = 'Includes Top 100 QBs from 2023-2025 by Attempts',
+       x = 'Yards per Attempt') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'none',
+        axis.title = element_text(),
+        axis.title.y = element_blank(),
+        panel.grid.major.y = element_blank())
+
+lm(YPA ~ transfer + as.factor(year), data = QB) %>%
+  summary()
+
+cp <- QB %>%
+  ggplot(aes(x = CP, 
+             y = transfer,
+             fill = transfer)) +
+  geom_boxplot() +
+  labs(title = 'Completion % Between Transfer and Non-Transfer Quarterbacks',
+       x = 'Completion %',
+       caption = 'Includes Top 100 QBs from 2023-2025 by Attempts',) +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'none',
+        axis.title = element_text(),
+        axis.title.y = element_blank(),
+        panel.grid.major.y = element_blank())
+
+lm(CP ~ transfer + as.factor(year), data = QB) %>%
+  summary()
+
+ypa_cp <- QB %>%
+  ggplot(aes(x = CP, 
+             y = YPA,
+             color = transfer)) +
+  geom_point(alpha = 0.8) +
+  labs(title = 'Transfer vs. Non-Transfer Quarterbacks',
+       x = 'Completon %',
+       y = 'Yards per Attempt',
+       caption = 'Includes Top 100 QBs from 2023-2025 by Attempts',
+       color = '') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 16),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text())
+
+ggsave(filename = "Images/ypa.png", 
+       plot = ypa,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+ggsave(filename = "Images/cp.png", 
+       plot = cp,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+ggsave(filename = "Images/ypa_cp.png", 
+       plot = ypa_cp,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+ypa
+cp
+ypa_cp
+```
+
+```{r}
+QB %>%
+  arrange(desc(CP)) %>%
+  select(first_name, last_name, year, transfer, CP)
+
+QB %>%
+  arrange(desc(YPA))  %>%
+  select(first_name, last_name, year, transfer, YPA)
+```

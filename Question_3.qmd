@@ -1,0 +1,166 @@
+---
+title: "Question_3"
+format: html
+---
+
+```{r}
+library(tidyverse)
+library(ggimage)
+library(cfbfastR)
+
+transfer_counts <- read.csv("Data/CFB_transfer_counts.csv") %>%
+  group_by(team, year) %>%
+  summarise(transfers = sum(total_transfers)) %>%
+  ungroup()
+
+transfer_portal <- read_csv("Data/CFB_transfer_portal.csv") %>%
+  rename(transfer_rating = points)
+
+recruiting <- read_csv("Data/CFB_recruiting_ranks.csv") %>%
+  rename(recruiting_rating = `4yr_recruiting`)
+
+ratings <- read_csv("Data/CFB_ratings.csv")
+
+logos <- read.csv("Data/logo.csv")
+
+team_merge <- left_join(transfer_portal, recruiting, by = c('team', 'year')) %>%
+  left_join(ratings, by = c('team', 'year')) %>%
+  left_join(transfer_counts, by = c('team', 'year'))
+
+team_merge <- team_merge %>%
+  mutate(`sp+_change` = `sp+` - `sp+_lag`,
+         fpi_change = fpi - fpi_lag)
+
+visual_df <- team_merge %>%
+  left_join(logos, by = 'team') %>%
+  select(team, year, transfers, transfer_rating, recruiting_rating,
+         `sp+`, fpi, `sp+_change`, fpi_change, logo)
+
+visual_df
+```
+
+```{r}
+visual_drop_na <- visual_df %>%
+  drop_na()
+
+rec_mod <- lm(`sp+` ~ recruiting_rating + transfers + as.factor(year), 
+              data = visual_drop_na)
+
+visual_drop_na <- visual_drop_na %>%
+  mutate(rec_resid = rec_mod$residuals)
+
+transfer_avp <- visual_drop_na %>%
+  ggplot(aes(x = transfer_rating, 
+             y = rec_resid,
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(x = '24/7 Sports Team Transfer Portal Composite Rating',
+       y = 'SP+ Regression Residuals',
+       title = 'Transfer Portal Team Composite Rating AV Plot',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 16),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+lm(rec_resid ~ transfer_rating, data = visual_drop_na) %>%
+  summary()
+
+ggsave(filename = "Images/transfer_avp.png", 
+       plot = transfer_avp,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+transfer_avp
+```
+
+```{r}
+
+avp_2023 <- visual_drop_na %>%
+  filter(year == 2023) %>%
+  ggplot(aes(x = transfer_rating, 
+             y = rec_resid)) +
+  geom_image(aes(image = logo), size = .05) +
+  geom_smooth(method = 'lm', se = FALSE,
+              linetype = 'dashed', alpha = .6) +
+  labs(x = '24/7 Sports Team Transfer Portal Composite Rating',
+       y = 'SP+ Regression Residuals',
+       title = '2023 Transfer Portal Team Composite Rating Outperformance') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/avp_2023.png", 
+       plot = avp_2023,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+avp_2024 <- visual_drop_na %>%
+  filter(year == 2024) %>%
+  ggplot(aes(x = transfer_rating, 
+             y = rec_resid)) +
+  geom_image(aes(image = logo), size = .05) +
+  geom_smooth(method = 'lm', se = FALSE,
+              linetype = 'dashed', alpha = .6) +
+  labs(x = '24/7 Sports Team Transfer Portal Composite Rating',
+       y = 'SP+ Regression Residuals',
+       title = '2024 Transfer Portal Team Composite Rating Outperformance') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/avp_2024.png", 
+       plot = avp_2024,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+avp_2025 <- visual_drop_na %>%
+  filter(year == 2025) %>%
+  ggplot(aes(x = transfer_rating, 
+             y = rec_resid)) +
+  geom_image(aes(image = logo), size = .05) +
+  geom_smooth(method = 'lm', se = FALSE,
+              linetype = 'dashed', alpha = .6) +
+  labs(x = '24/7 Sports Team Transfer Portal Composite Rating',
+       y = 'SP+ Regression Residuals',
+       title = '2025 Transfer Portal Team Composite Rating Outperformance') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/avp_2025.png", 
+       plot = avp_2025,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+avp_2023
+avp_2024
+avp_2025
+```
+
+```{r}
+top_ten_tp <- visual_drop_na %>%
+  arrange(desc(rec_resid)) %>%
+  filter(transfers >= 20) %>%
+  head(10)
+
+top_ten_tp
+
+# write_csv(top_ten_tp, "Data/CFB_top_ten.csv")
+```

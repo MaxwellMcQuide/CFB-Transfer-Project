@@ -1,0 +1,214 @@
+,year,team,worst_off_category,worst_def_category,filled_off_gap,filled_def_gap,off_improvement,def_improvement
+0,2023,Alabama,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,0.3213702490273168,0.059598274664458155
+1,2023,Arizona,adj_off_havoc_front_seven,adj_def_rush_success_rate,False,True,0.15020340706839522,-0.21810935814058827
+2,2023,Arizona State,adj_off_pass_explosiveness,adj_def_rush_success_rate,True,True,0.0035367628308395197,-0.1529002715751595
+3,2023,Arkansas,adj_off_rush_explosiveness,adj_def_pass_explosiveness,False,True,0.0035602253566158243,0.002228764384708125
+4,2023,Auburn,adj_off_pass_success_rate,adj_def_rush_success_rate,True,True,0.09436381591554989,-0.06834407773975851
+5,2023,BYU,adj_off_havoc_front_seven,adj_def_pass_success_rate,True,True,0.6697440895100758,-0.08181354257731142
+6,2023,Baylor,adj_off_havoc_front_seven,adj_def_pass_success_rate,False,False,0.32396657873889945,0.051440132405387806
+7,2023,Boston College,adj_off_rush_success_rate,adj_def_havoc_front_seven,True,False,0.27214914672670937,-0.3312393460362589
+8,2023,California,adj_off_rush_success_rate,adj_def_pass_success_rate,True,True,0.08722467639043748,-0.11297754487822266
+9,2023,Cincinnati,adj_off_rush_success_rate,adj_def_pass_explosiveness,True,True,0.17290411449233953,0.053776564654079706
+10,2023,Clemson,adj_off_pass_explosiveness,adj_def_havoc_front_seven,False,False,-0.13072259729899177,0.05745203497740563
+11,2023,Colorado,adj_off_pass_success_rate,adj_def_pass_success_rate,True,True,0.256324618117909,-0.07003675892430578
+12,2023,Duke,adj_off_havoc_front_seven,adj_def_pass_success_rate,True,True,0.11523991374279388,-0.04890920153243128
+13,2023,Florida,adj_off_havoc_front_seven,adj_def_rush_explosiveness,True,True,0.4930005367686528,0.24448118615994385
+14,2023,Florida State,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,True,-0.05262969691885166,-0.09277179839350998
+15,2023,Georgia,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,0.14374367274083477,-0.027088316683082432
+16,2023,Georgia Tech,adj_off_rush_success_rate,adj_def_rush_success_rate,True,True,0.32852053579936535,0.07327375051946282
+17,2023,Houston,adj_off_rush_explosiveness,adj_def_rush_explosiveness,True,True,0.029422718652936948,-0.034475335602943365
+18,2023,Illinois,adj_off_pass_explosiveness,adj_def_rush_explosiveness,False,False,0.056289846923419415,-0.21708745725656017
+19,2023,Indiana,adj_off_pass_explosiveness,adj_def_pass_success_rate,True,True,0.084888522354442,-0.1065104723474528
+20,2023,Iowa,adj_off_pass_success_rate,adj_def_havoc_front_seven,True,False,-0.039014505014334976,-0.14504759966924824
+21,2023,Iowa State,adj_off_rush_success_rate,adj_def_havoc_front_seven,False,False,-0.11913883514917004,-0.31021257763385446
+22,2023,Kansas,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,True,0.09191204156939525,-0.05890317967945241
+23,2023,Kansas State,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,False,-0.21437481572203038,0.028247555438198704
+24,2023,Kentucky,adj_off_rush_explosiveness,adj_def_rush_explosiveness,True,False,0.5350377139423805,-0.1530921358522264
+25,2023,LSU,adj_off_pass_explosiveness,adj_def_pass_explosiveness,False,True,0.14782079892636102,0.018234574262463034
+26,2023,Louisville,adj_off_rush_success_rate,adj_def_havoc_front_seven,True,False,0.21215664613235033,-0.20173837657960422
+27,2023,Maryland,adj_off_rush_success_rate,adj_def_pass_success_rate,True,False,0.023886505695800964,-0.01467391304347843
+28,2023,Miami,adj_off_rush_explosiveness,adj_def_havoc_front_seven,True,True,0.2955834460016855,-0.12498020609317242
+29,2023,Michigan,adj_off_havoc_front_seven,adj_def_havoc_front_seven,True,False,-0.12263798627002347,0.45952969525748444
+30,2023,Michigan State,adj_off_rush_success_rate,adj_def_pass_success_rate,False,True,-0.06909962527916809,-0.0789816102471727
+31,2023,Minnesota,adj_off_havoc_front_seven,adj_def_rush_explosiveness,False,True,0.14945652173913113,-0.06849693654707244
+32,2023,Mississippi State,adj_off_pass_explosiveness,adj_def_havoc_front_seven,False,False,0.3406051394963224,-0.024962435170373977
+33,2023,Missouri,adj_off_rush_success_rate,adj_def_havoc_front_seven,False,False,0.06791779452424379,0.010272903179037387
+34,2023,NC State,adj_off_rush_explosiveness,adj_def_pass_explosiveness,False,False,0.15853765232704917,-0.08139291498178851
+35,2023,Nebraska,adj_off_rush_success_rate,adj_def_rush_success_rate,True,False,0.019365415517806236,-0.26088710734219017
+36,2023,North Carolina,adj_off_rush_success_rate,adj_def_pass_success_rate,False,True,0.09851301156183129,-0.09914775586214654
+37,2023,Northwestern,adj_off_rush_explosiveness,adj_def_pass_success_rate,False,False,0.0684442323834812,0.015922949588112606
+38,2023,Notre Dame,adj_off_rush_explosiveness,adj_def_rush_explosiveness,False,True,0.11579177961804787,-0.057462066315356705
+39,2023,Ohio State,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,True,0.3083906176931032,-0.26004786119622936
+40,2023,Oklahoma,adj_off_havoc_front_seven,adj_def_havoc_front_seven,True,False,-0.034660810777004586,0.09762683449678455
+41,2023,Oklahoma State,adj_off_rush_success_rate,adj_def_rush_explosiveness,False,False,0.08491835473456398,0.03533508579747725
+42,2023,Ole Miss,adj_off_pass_explosiveness,adj_def_pass_success_rate,True,True,0.18676724025228883,-0.0927958420558048
+43,2023,Oregon,adj_off_havoc_front_seven,adj_def_pass_success_rate,True,True,-0.1388294533835443,-0.1552308472462565
+44,2023,Oregon State,adj_off_havoc_front_seven,adj_def_rush_explosiveness,False,True,0.3014765019956457,-0.2254557678261273
+45,2023,Penn State,adj_off_rush_success_rate,adj_def_havoc_front_seven,False,False,0.2314221696475514,0.2563504253308132
+46,2023,Pittsburgh,adj_off_pass_success_rate,adj_def_rush_explosiveness,True,False,-0.11849279872823844,-0.11220082791484569
+47,2023,Purdue,adj_off_havoc_front_seven,adj_def_pass_explosiveness,True,True,1.0974422521863074,0.08816051837135475
+48,2023,Rutgers,adj_off_rush_explosiveness,adj_def_rush_success_rate,False,False,0.3244152418961619,0.0774447318795739
+49,2023,SMU,adj_off_rush_explosiveness,adj_def_rush_explosiveness,True,True,-0.007105811685964017,-0.10044406017153874
+50,2023,South Carolina,adj_off_pass_success_rate,adj_def_rush_success_rate,True,True,0.08583101745871369,-0.11967177479636308
+51,2023,Stanford,adj_off_rush_explosiveness,adj_def_rush_success_rate,True,False,0.19576398569044534,0.04990755857659719
+52,2023,Syracuse,adj_off_pass_explosiveness,adj_def_rush_success_rate,False,False,0.11704578304993062,-0.044130014001478826
+53,2023,TCU,adj_off_pass_success_rate,adj_def_pass_explosiveness,True,False,0.17619027992938133,-0.06419822321683133
+54,2023,Tennessee,adj_off_havoc_front_seven,adj_def_pass_success_rate,False,False,0.050431035566721835,-0.06759056119704446
+55,2023,Texas,adj_off_havoc_front_seven,adj_def_pass_success_rate,False,False,0.17765771926619672,-0.013370710293606572
+56,2023,Texas A&M,adj_off_pass_success_rate,adj_def_rush_success_rate,False,False,0.1536667834693192,-0.22478634437616354
+57,2023,Texas Tech,adj_off_pass_success_rate,adj_def_pass_explosiveness,False,True,0.003746075127270466,-0.1290022483704983
+58,2023,UCF,adj_off_havoc_front_seven,adj_def_rush_explosiveness,True,False,0.08973633587617967,-0.091603221419436
+59,2023,UCLA,adj_off_pass_explosiveness,adj_def_pass_success_rate,True,False,0.0838881111322448,-0.17933185000676355
+60,2023,UConn,adj_off_pass_success_rate,adj_def_rush_success_rate,True,True,0.18023837685378966,-0.09003758944515104
+61,2023,USC,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,True,0.666024087077624,-0.10848848427888247
+62,2023,Utah,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,0.3552327485942512,-0.0817489165385152
+63,2023,Vanderbilt,adj_off_rush_success_rate,adj_def_rush_explosiveness,False,True,-0.0605308688007711,0.04074297481419438
+64,2023,Virginia,adj_off_rush_explosiveness,adj_def_pass_success_rate,True,False,0.12155348761315014,-0.0009721478988658483
+65,2023,Virginia Tech,adj_off_pass_success_rate,adj_def_pass_explosiveness,True,False,0.07481394437916204,-0.08150798808891514
+66,2023,Wake Forest,adj_off_rush_explosiveness,adj_def_pass_explosiveness,False,False,0.030753194978212158,0.03370724999919952
+67,2023,Washington,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,False,0.742008994009046,-0.21364745614068445
+68,2023,Washington State,adj_off_pass_explosiveness,adj_def_pass_explosiveness,True,False,0.08506230540853532,-0.0644054095949955
+69,2023,West Virginia,adj_off_pass_explosiveness,adj_def_pass_explosiveness,True,True,0.14094567926678558,-0.017290126002537064
+70,2023,Wisconsin,adj_off_pass_success_rate,adj_def_havoc_front_seven,True,False,-0.06216888736406748,-0.004885627554557051
+71,2024,Alabama,adj_off_pass_success_rate,adj_def_rush_explosiveness,False,False,0.08032066306895831,-0.22590863298306751
+72,2024,Arizona,adj_off_rush_explosiveness,adj_def_havoc_front_seven,True,True,0.2877510828132715,-0.2261360544217683
+73,2024,Arizona State,adj_off_pass_success_rate,adj_def_pass_success_rate,True,True,0.3398519183150143,-0.08281550358923374
+74,2024,Arkansas,adj_off_pass_success_rate,adj_def_pass_explosiveness,True,True,0.2440644584436479,-0.1397740474499516
+75,2024,Auburn,adj_off_pass_success_rate,adj_def_pass_explosiveness,False,False,0.12650266876640412,-0.029286502150419766
+76,2024,BYU,adj_off_pass_success_rate,adj_def_pass_success_rate,False,False,0.2282223025752625,-0.1773680709534368
+77,2024,Baylor,adj_off_rush_success_rate,adj_def_pass_success_rate,True,False,0.10902122213166775,-0.09632004801470456
+78,2024,Boston College,adj_off_pass_success_rate,adj_def_pass_explosiveness,False,True,0.12953632080079688,-0.2367163967021425
+79,2024,California,adj_off_pass_success_rate,adj_def_pass_success_rate,True,True,0.10254724214520688,-0.08791106968358321
+80,2024,Cincinnati,adj_off_pass_explosiveness,adj_def_rush_explosiveness,True,True,-0.053292931224109955,-0.2837424134596278
+81,2024,Clemson,adj_off_pass_explosiveness,adj_def_rush_explosiveness,False,False,0.16955467963269377,-0.043973157206685404
+82,2024,Colorado,adj_off_rush_success_rate,adj_def_pass_success_rate,True,True,0.09302289416846637,-0.2408860172762297
+83,2024,Duke,adj_off_rush_success_rate,adj_def_pass_success_rate,True,True,-0.1909953998049483,-0.15525427608806042
+84,2024,Florida,adj_off_rush_success_rate,adj_def_rush_explosiveness,False,False,0.08064748842281058,-0.32052254375697814
+85,2024,Florida State,adj_off_rush_success_rate,adj_def_havoc_front_seven,True,True,0.05844142273711675,-0.21741310344827644
+86,2024,Georgia,adj_off_pass_explosiveness,adj_def_rush_explosiveness,False,False,0.03295558905072669,-0.11153923631011388
+87,2024,Georgia Tech,adj_off_havoc_front_seven,adj_def_rush_success_rate,False,True,-0.055778031147488805,-0.2355464392003274
+88,2024,Houston,adj_off_rush_success_rate,adj_def_pass_success_rate,True,True,-0.11629871846910105,-0.1816771604380495
+89,2024,Illinois,adj_off_rush_explosiveness,adj_def_pass_success_rate,False,False,0.14948005161503952,-0.07173046767315323
+90,2024,Indiana,adj_off_pass_explosiveness,adj_def_pass_success_rate,True,True,0.0841569003468524,-0.1215055785968806
+91,2024,Iowa,adj_off_rush_success_rate,adj_def_havoc_front_seven,False,False,0.3076441169073545,0.07769051358941484
+92,2024,Iowa State,adj_off_rush_success_rate,adj_def_pass_explosiveness,False,False,0.2489863462001094,-0.002240914444527475
+93,2024,Kansas,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,False,-0.19195678011885567,0.021392074194088857
+94,2024,Kansas State,adj_off_havoc_front_seven,adj_def_rush_explosiveness,False,False,0.12191316146540017,-0.12117435070901025
+95,2024,Kentucky,adj_off_rush_success_rate,adj_def_pass_success_rate,False,False,0.1756722947141482,-0.11703900945280277
+96,2024,LSU,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,True,0.12642408098028834,-0.08340717609975093
+97,2024,Louisville,adj_off_rush_explosiveness,adj_def_pass_explosiveness,True,True,0.22673243168257334,-0.10606594089123556
+98,2024,Maryland,adj_off_pass_explosiveness,adj_def_rush_success_rate,False,False,-0.04235221992474968,-0.056171893147502885
+99,2024,Miami,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,True,-0.21574173190120682,-0.05673253454269482
+100,2024,Michigan,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,0.5376940930339007,-0.20672847682119216
+101,2024,Michigan State,adj_off_rush_success_rate,adj_def_pass_success_rate,False,True,0.2292532933332748,0.029456549139274944
+102,2024,Minnesota,adj_off_rush_explosiveness,adj_def_rush_success_rate,True,False,0.10180797406648287,-0.18101449260328872
+103,2024,Mississippi State,adj_off_pass_success_rate,adj_def_pass_success_rate,True,True,0.15377687987650104,0.23184399161620906
+104,2024,Missouri,adj_off_rush_success_rate,adj_def_havoc_front_seven,True,True,0.07758105283200055,-0.13766482910694589
+105,2024,NC State,adj_off_pass_success_rate,adj_def_rush_explosiveness,False,True,0.20974840252687887,0.16394647056894915
+106,2024,Nebraska,adj_off_pass_success_rate,adj_def_havoc_front_seven,False,False,0.33343956386379375,-0.026463415939623893
+107,2024,North Carolina,adj_off_pass_explosiveness,adj_def_pass_explosiveness,False,False,0.06283650419364847,0.11234226102150831
+108,2024,Northwestern,adj_off_rush_explosiveness,adj_def_pass_success_rate,True,False,0.34870337993614575,-0.0018118115036236755
+109,2024,Notre Dame,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,-0.020574680374824305,-0.11059276325662268
+110,2024,Ohio State,adj_off_rush_explosiveness,adj_def_havoc_front_seven,False,False,0.3169598998212121,0.4291833024118738
+111,2024,Oklahoma,adj_off_havoc_front_seven,adj_def_pass_explosiveness,True,False,0.708866237836055,-0.10554241427118849
+112,2024,Oklahoma State,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,False,0.04100348896171243,-0.05455494510046933
+113,2024,Ole Miss,adj_off_rush_success_rate,adj_def_rush_success_rate,True,False,-0.0007532967398873699,-0.21397636536078465
+114,2024,Oregon,adj_off_havoc_front_seven,adj_def_rush_success_rate,False,False,0.28631327364733394,0.01025693586123461
+115,2024,Oregon State,adj_off_rush_explosiveness,adj_def_rush_success_rate,True,True,0.01318181600574337,0.10844333733588514
+116,2024,Penn State,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,0.0351786903440631,-0.2600573551743076
+117,2024,Pittsburgh,adj_off_pass_success_rate,adj_def_pass_explosiveness,False,False,0.13207106741573016,0.005575922485094362
+118,2024,Purdue,adj_off_pass_explosiveness,adj_def_pass_explosiveness,False,False,0.0741153736748151,-0.06122557454600255
+119,2024,Rutgers,adj_off_pass_success_rate,adj_def_rush_success_rate,False,False,0.14749750111957025,0.04505622456140331
+120,2024,SMU,adj_off_havoc_front_seven,adj_def_havoc_front_seven,True,True,0.5107378143667497,-0.1239035827186509
+121,2024,South Carolina,adj_off_rush_success_rate,adj_def_rush_success_rate,True,True,0.1716225405453307,-0.008587193448926866
+122,2024,Stanford,adj_off_pass_success_rate,adj_def_rush_success_rate,False,False,0.1403161855317822,-0.22337099812305963
+123,2024,Syracuse,adj_off_rush_success_rate,adj_def_rush_success_rate,True,False,0.16131026252630834,-0.07013732409289486
+124,2024,TCU,adj_off_havoc_front_seven,adj_def_pass_success_rate,True,True,0.2880000000000008,-0.1437948443581576
+125,2024,Tennessee,adj_off_pass_explosiveness,adj_def_havoc_front_seven,False,False,-0.007717392904818903,0.18298526969843024
+126,2024,Texas,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,0.3575772546856441,0.20739904690243308
+127,2024,Texas A&M,adj_off_rush_explosiveness,adj_def_havoc_front_seven,False,False,0.15443834333764542,-0.22712540540540496
+128,2024,Texas Tech,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,False,0.14911158798283278,0.03384391478466397
+129,2024,UCF,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,True,0.06859515389964357,-0.27624002491326005
+130,2024,UCLA,adj_off_pass_success_rate,adj_def_havoc_front_seven,False,True,0.10447634737585282,-0.3378991735289262
+131,2024,UConn,adj_off_pass_success_rate,adj_def_pass_success_rate,True,True,0.09447194719471942,-0.2807888796483309
+132,2024,USC,adj_off_havoc_front_seven,adj_def_rush_success_rate,False,False,-0.25890055517104216,-0.055890839419109356
+133,2024,Utah,adj_off_pass_explosiveness,adj_def_pass_explosiveness,True,False,0.15825773364016263,-0.025165865623894324
+134,2024,Vanderbilt,adj_off_rush_success_rate,adj_def_pass_success_rate,True,False,0.08788112396025267,-0.05029385800691952
+135,2024,Virginia,adj_off_rush_explosiveness,adj_def_rush_success_rate,False,False,0.052909363805608706,-0.1522158438485338
+136,2024,Virginia Tech,adj_off_pass_success_rate,adj_def_havoc_front_seven,False,False,0.018471536581206253,-0.10084908461157806
+137,2024,Wake Forest,adj_off_rush_explosiveness,adj_def_pass_explosiveness,False,False,0.2302059300132606,-0.28160706379040074
+138,2024,Washington,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,True,0.5220911878961363,-0.07421392115613308
+139,2024,Washington State,adj_off_pass_explosiveness,adj_def_rush_success_rate,True,False,0.055957682018372965,0.12195419954958112
+140,2024,West Virginia,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,True,0.24296098605525582,0.11998877284841424
+141,2024,Wisconsin,adj_off_pass_explosiveness,adj_def_pass_success_rate,False,True,0.11893566363984827,-0.10009537867677396
+142,2025,Alabama,adj_off_pass_explosiveness,adj_def_pass_explosiveness,False,False,0.03263308672399746,-0.05791021552995574
+143,2025,Arizona,adj_off_rush_success_rate,adj_def_pass_success_rate,True,True,0.1366576570212171,-0.24594047864499177
+144,2025,Arizona State,adj_off_havoc_front_seven,adj_def_pass_success_rate,True,False,0.3865011145984177,-0.10284059829432174
+145,2025,Arkansas,adj_off_rush_explosiveness,adj_def_pass_success_rate,True,True,0.0808309101665484,0.008975257274569787
+146,2025,Auburn,adj_off_rush_explosiveness,adj_def_pass_explosiveness,False,False,0.1717984885569783,-0.08747931826055762
+147,2025,BYU,adj_off_havoc_front_seven,adj_def_rush_success_rate,False,True,-0.14737160190039048,-0.14617433668773883
+148,2025,Baylor,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,True,0.28519510425571953,-0.1668730132259191
+149,2025,Boston College,adj_off_rush_explosiveness,adj_def_pass_success_rate,False,False,-0.04053176331055875,-0.0242515712942826
+150,2025,California,adj_off_pass_explosiveness,adj_def_pass_explosiveness,True,True,0.012779177192965754,-0.17104275440301347
+151,2025,Cincinnati,adj_off_pass_explosiveness,adj_def_pass_explosiveness,True,True,0.13149826142567828,-0.11161877612492309
+152,2025,Clemson,adj_off_pass_explosiveness,adj_def_rush_explosiveness,False,False,-0.001588438131757288,-0.17064154352133837
+153,2025,Colorado,adj_off_rush_explosiveness,adj_def_havoc_front_seven,True,True,0.1937674534378751,-0.2800535631129984
+154,2025,Duke,adj_off_rush_explosiveness,adj_def_havoc_front_seven,False,False,0.30334259669693964,-0.21891223657727768
+155,2025,Florida,adj_off_pass_success_rate,adj_def_rush_success_rate,False,False,-0.05968458641562292,-0.10429978835095016
+156,2025,Florida State,adj_off_pass_success_rate,adj_def_pass_explosiveness,True,False,0.3426656068018143,-0.09316536974886329
+157,2025,Georgia,adj_off_rush_explosiveness,adj_def_havoc_front_seven,False,False,0.048802561394293544,-0.2541692538076631
+158,2025,Georgia Tech,adj_off_havoc_front_seven,adj_def_rush_explosiveness,False,True,0.05807940264642354,-0.0009756134977435652
+159,2025,Houston,adj_off_rush_success_rate,adj_def_havoc_front_seven,True,True,0.12004287097847793,-0.19712255185895253
+160,2025,Illinois,adj_off_rush_explosiveness,adj_def_rush_success_rate,False,False,-0.10273000087255366,-0.16763504244038516
+161,2025,Indiana,adj_off_havoc_front_seven,adj_def_havoc_front_seven,True,False,-0.1173114468638975,0.05206935474513408
+162,2025,Iowa,adj_off_pass_success_rate,adj_def_rush_success_rate,False,False,0.003417793544808142,-0.10562340434422866
+163,2025,Iowa State,adj_off_rush_success_rate,adj_def_rush_explosiveness,False,False,0.13200770689772565,-0.20747380109503272
+164,2025,Kansas,adj_off_havoc_front_seven,adj_def_rush_success_rate,True,True,0.17555490100784804,-0.1277048683084934
+165,2025,Kansas State,adj_off_havoc_front_seven,adj_def_pass_explosiveness,True,False,0.48067790748995626,-0.0963590505573862
+166,2025,Kentucky,adj_off_rush_explosiveness,adj_def_rush_success_rate,True,True,0.0764766749031262,-0.07723713215829371
+167,2025,LSU,adj_off_havoc_front_seven,adj_def_rush_explosiveness,False,False,0.7767361168201504,-0.1826291098591633
+168,2025,Louisville,adj_off_havoc_front_seven,adj_def_pass_explosiveness,True,True,0.32751494886890137,-0.16266485807186903
+169,2025,Maryland,adj_off_rush_success_rate,adj_def_pass_success_rate,False,False,-0.06913744636813224,-0.009113303229216153
+170,2025,Miami,adj_off_havoc_front_seven,adj_def_rush_explosiveness,False,False,0.019244492389996256,-0.15600005006343015
+171,2025,Michigan,adj_off_pass_explosiveness,adj_def_havoc_front_seven,False,False,0.0399497102994097,-0.06170261378338303
+172,2025,Michigan State,adj_off_rush_explosiveness,adj_def_pass_explosiveness,False,True,0.1534486421221357,-0.13022953808500473
+173,2025,Minnesota,adj_off_pass_explosiveness,adj_def_pass_success_rate,True,False,-0.012301681626792127,0.1312932989423903
+174,2025,Mississippi State,adj_off_rush_success_rate,adj_def_pass_success_rate,True,True,0.082928890742709,-0.25813042576051193
+175,2025,Missouri,adj_off_havoc_front_seven,adj_def_havoc_front_seven,True,False,0.1416941588655918,0.044230526317484614
+176,2025,NC State,adj_off_rush_success_rate,adj_def_rush_explosiveness,False,False,-0.012033615431958444,-0.17965192408901054
+177,2025,Nebraska,adj_off_pass_explosiveness,adj_def_havoc_front_seven,False,False,0.02529713661605118,-0.18929183339471276
+178,2025,North Carolina,adj_off_pass_success_rate,adj_def_pass_explosiveness,True,True,0.04950827824330507,-0.20229742450678803
+179,2025,Northwestern,adj_off_pass_explosiveness,adj_def_pass_success_rate,True,False,0.11845889491985875,-0.022393326014240836
+180,2025,Notre Dame,adj_off_pass_explosiveness,adj_def_rush_success_rate,False,False,0.22033412610192954,-0.10449793588077691
+181,2025,Ohio State,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,-0.05039602465580133,-0.17927068132584656
+182,2025,Oklahoma,adj_off_pass_success_rate,adj_def_havoc_front_seven,True,False,0.17211200630030907,0.2169455508260488
+183,2025,Oklahoma State,adj_off_havoc_front_seven,adj_def_rush_explosiveness,True,True,0.5162446409527697,-0.1442174783878115
+184,2025,Ole Miss,adj_off_havoc_front_seven,adj_def_havoc_front_seven,True,True,-0.24641923036476132,-0.363057469530618
+185,2025,Oregon,adj_off_rush_explosiveness,adj_def_havoc_front_seven,False,False,0.25349246006909504,-0.18452512144220648
+186,2025,Oregon State,adj_off_pass_explosiveness,adj_def_rush_success_rate,False,False,-0.05743716210758571,-0.17528282599107894
+187,2025,Penn State,adj_off_havoc_front_seven,adj_def_havoc_front_seven,False,False,0.2610920227792125,-0.16177677564913812
+188,2025,Pittsburgh,adj_off_pass_success_rate,adj_def_pass_explosiveness,False,False,-2.500609345169587e-05,-0.0582707804902028
+189,2025,Purdue,adj_off_rush_explosiveness,adj_def_pass_success_rate,True,True,0.2164339403458653,-0.03279260968268971
+190,2025,Rutgers,adj_off_havoc_front_seven,adj_def_rush_success_rate,False,False,0.3046685391621901,-0.04581845794618023
+191,2025,SMU,adj_off_rush_success_rate,adj_def_pass_explosiveness,True,False,-0.011575869179458066,-0.09422912129456035
+192,2025,South Carolina,adj_off_rush_success_rate,adj_def_havoc_front_seven,False,True,-0.07986296407823519,-0.2534394442156054
+193,2025,Stanford,adj_off_rush_success_rate,adj_def_pass_success_rate,True,False,-0.0758389141694265,-0.08837209332276376
+194,2025,Syracuse,adj_off_rush_explosiveness,adj_def_pass_success_rate,True,False,0.09565081270598545,-0.036238484503898126
+195,2025,TCU,adj_off_rush_explosiveness,adj_def_rush_success_rate,False,False,-0.09233165375233325,-0.16665743211139744
+196,2025,Tennessee,adj_off_pass_explosiveness,adj_def_havoc_front_seven,False,False,0.06832283055915188,-0.22016446798545983
+197,2025,Texas,adj_off_rush_explosiveness,adj_def_havoc_front_seven,False,False,0.01974578890383975,-0.14728484260512184
+198,2025,Texas A&M,adj_off_havoc_front_seven,adj_def_pass_explosiveness,False,False,-0.14561576178032193,-0.08148571994089653
+199,2025,Texas Tech,adj_off_havoc_front_seven,adj_def_rush_explosiveness,False,False,0.08219271054990494,-0.28514236282504113
+200,2025,UCF,adj_off_pass_success_rate,adj_def_havoc_front_seven,True,True,0.024695798276347977,-0.1142776205211705
+201,2025,UCLA,adj_off_rush_success_rate,adj_def_pass_success_rate,True,True,0.2741847869966462,0.006207848697556491
+202,2025,UConn,adj_off_havoc_front_seven,adj_def_rush_success_rate,False,True,-0.15068493150684822,0.23073690904754873
+203,2025,USC,adj_off_rush_explosiveness,adj_def_pass_success_rate,False,True,0.17842083273063317,-0.06015870489912832
+204,2025,Utah,adj_off_pass_success_rate,adj_def_rush_explosiveness,True,False,0.30478123104677474,0.06946231835549138
+205,2025,Vanderbilt,adj_off_rush_explosiveness,adj_def_pass_success_rate,True,False,0.3857350342411947,-0.06767607488973985
+206,2025,Virginia,adj_off_pass_success_rate,adj_def_pass_explosiveness,False,True,0.12078509671100104,-0.03278835573275925
+207,2025,Virginia Tech,adj_off_pass_success_rate,adj_def_pass_explosiveness,False,True,-0.084090483226418,-0.10304048911150886
+208,2025,Wake Forest,adj_off_pass_explosiveness,adj_def_pass_success_rate,True,True,0.2404472136884833,-0.36485373170976715
+209,2025,Washington,adj_off_rush_explosiveness,adj_def_rush_success_rate,False,True,0.2542517267034337,-0.20466587153140922
+210,2025,Washington State,adj_off_pass_explosiveness,adj_def_rush_success_rate,False,True,-0.09481351870626073,-0.11582977091324055
+211,2025,West Virginia,adj_off_rush_success_rate,adj_def_pass_explosiveness,True,True,-0.07600078585383707,-0.04915755225040913
+212,2025,Wisconsin,adj_off_rush_explosiveness,adj_def_rush_success_rate,False,True,0.21194556734175227,-0.015498467157966928

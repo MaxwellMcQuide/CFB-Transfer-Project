@@ -1,0 +1,497 @@
+---
+title: "Question_1"
+format: html
+---
+
+```{r setup}
+#| label: setup
+knitr::opts_chunk$set(fig.height = 4,
+                      fig.width = 6)
+
+library(tidyverse)
+library(ggimage)
+library(cfbfastR)
+library(ggthemes)
+
+Sys.setenv(CFBD_API_KEY = "API_KEY")
+
+transfer_counts <- read.csv("Data/CFB_transfer_counts.csv")
+ratings <- read.csv("Data/CFB_ratings.csv")
+logos <- read.csv("Data/logo.csv")
+stat_transfers <- read_csv("Data/CFB_stat_transfer_merge.csv")
+
+merge_ratings <- transfer_counts %>%
+  group_by(team, year) %>%
+  summarise(transfers = sum(total_transfers)) %>%
+  ungroup() %>%
+  left_join(ratings, by = c('team', 'year')) %>%
+  left_join(logos, by = 'team')
+
+merge_stats <- stat_transfers %>%
+  left_join(logos, by = 'team')
+
+merge_stats
+```
+
+```{r}
+sp_by_num <- merge_ratings %>%
+  ggplot(aes(x = transfers, 
+             y = sp.,
+             color = as.factor(year))) +
+  geom_point(alpha = .8) +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(x = 'Number of Transfers',
+       y = 'SP+',
+       title = 'SP+ by # Transfers (2023 - 2025)',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 16),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+lm(sp. ~ transfers*as.factor(year), data = merge_ratings) %>%
+  summary()
+
+ggsave(filename = "Images/sp+_by_num_transfers.png", 
+       plot = sp_by_num,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+sp_by_num
+```
+
+```{r}
+fpi_by_num <- merge_ratings %>%
+  ggplot(aes(x = transfers, 
+             y = fpi,
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(x = 'Number of Transfers',
+       y = 'FPI',
+       title = 'FPI by # Transfers (2023 - 2025)',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 16),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+lm(fpi ~ transfers*as.factor(year), data = merge_ratings) %>%
+  summary()
+
+ggsave(filename = "Images/fpi_by_num_transfers.png", 
+       plot = fpi_by_num,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+fpi_by_num
+```
+
+```{r}
+merge_ratings %>%
+  group_by(year) %>%
+  summarize(avg_transfers = mean(transfers))
+```
+
+```{r}
+sp_2023 <- merge_ratings %>%
+  filter(year == 2023) %>%
+  ggplot(aes(x = transfers, 
+             y = sp.)) +
+  geom_image(aes(image = logo), size = .05) +
+  geom_smooth(method = 'lm', se = FALSE,
+              linetype = 'dashed', alpha = .6) +
+  labs(x = 'Number of Transfers',
+       y = 'SP+',
+       title = '2023 SP+ by # Transfers') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 16),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+sp_2024 <- merge_ratings %>%
+  filter(year == 2024) %>%
+  ggplot(aes(x = transfers, 
+             y = sp.)) +
+  geom_image(aes(image = logo), size = .05) +
+  geom_smooth(method = 'lm', se = FALSE,
+              linetype = 'dashed', alpha = .6) +
+  labs(x = 'Number of Transfers',
+       y = 'SP+',
+       title = '2024 SP+ by # Transfers') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 16),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+sp_2025 <- merge_ratings %>%
+  filter(year == 2025) %>%
+  ggplot(aes(x = transfers, 
+             y = sp.)) +
+  geom_image(aes(image = logo), size = .05) +
+  geom_smooth(method = 'lm', se = FALSE,
+              linetype = 'dashed', alpha = .6) +
+  labs(x = 'Number of Transfers',
+       y = 'SP+',
+       title = '2025 SP+ by # Transfers') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 16),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/2023_SP+_by_num_transfers.png", 
+       plot = sp_2023,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+ggsave(filename = "Images/2024_SP+_by_num_transfers.png", 
+       plot = sp_2024,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+ggsave(filename = "Images/2025_SP+_by_num_transfers.png", 
+       plot = sp_2025,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+sp_2023
+sp_2024
+sp_2025
+```
+
+```{r}
+off_pass_sr_mod <- merge_stats %>%
+  lm(adj_off_pass_success_rate ~ off_pass_sr_pct*as.factor(year),
+     data = .)
+
+summary(off_pass_sr_mod)
+
+off_pass_sr <- merge_stats %>%
+  ggplot(aes(x = off_pass_sr_pct, 
+             y = adj_off_pass_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Passing Success Rate',
+       x = '% of Passing Offense Composed of Transfers',
+       y = 'Passing Success Rate',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/off_pass_sr.png", 
+       plot = off_pass_sr,
+       width = 6, 
+       height = 4, 
+       units = "in")
+```
+
+```{r}
+def_pass_sr_mod <- merge_stats %>%
+  lm(adj_def_pass_success_rate ~ def_pass_sr_pct*as.factor(year),
+     data = .)
+
+summary(def_pass_sr_mod)
+
+def_pass_sr <- merge_stats %>%
+  ggplot(aes(x = def_pass_sr_pct, 
+             y = adj_def_pass_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Passing Success Rate',
+       x = '% of Passing Defense Composed of Transfers',
+       y = 'Passing Success Rate',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/def_pass_sr.png", 
+       plot = def_pass_sr,
+       width = 6, 
+       height = 4, 
+       units = "in")
+```
+
+```{r}
+off_pass_exp_mod <- merge_stats %>%
+  lm(adj_off_pass_explosiveness ~ off_pass_exp_pct*as.factor(year),
+     data = .)
+
+summary(off_pass_exp_mod)
+
+off_pass_exp <- merge_stats %>%
+  ggplot(aes(x = off_pass_exp_pct, 
+             y = adj_off_pass_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Passing Explosiveness',
+       x = '% of Passing Offense Composed of Transfers',
+       y = 'Passing Explosiveness',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/off_pass_exp.png", 
+       plot = off_pass_exp,
+       width = 6, 
+       height = 4, 
+       units = "in")
+```
+
+```{r}
+def_pass_exp_mod <- merge_stats %>%
+  lm(adj_def_pass_explosiveness ~ def_pass_exp_pct*as.factor(year),
+     data = .)
+
+summary(def_pass_exp_mod)
+
+def_pass_exp <- merge_stats %>%
+  ggplot(aes(x = def_pass_exp_pct, 
+             y = adj_def_pass_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Passing Explosiveness',
+       x = '% of Passing Defense Composed of Transfers',
+       y = 'Passing Explosiveness',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/def_pass_exp.png", 
+       plot = def_pass_exp,
+       width = 6, 
+       height = 4, 
+       units = "in")
+```
+
+```{r}
+off_rush_sr_mod <- merge_stats %>%
+  lm(adj_off_rush_success_rate ~ off_rush_sr_pct*as.factor(year),
+     data = .)
+
+summary(off_rush_sr_mod)
+
+off_rush_sr <- merge_stats %>%
+  ggplot(aes(x = off_rush_sr_pct, 
+             y = adj_off_rush_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Rushing Success Rate',
+       x = '% of Rushing Offense Composed of Transfers',
+       y = 'Rushing Success Rate',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/off_rush_sr.png", 
+       plot = off_rush_sr,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+off_rush_sr
+```
+
+```{r}
+def_rush_sr_mod <- merge_stats %>%
+  lm(adj_def_rush_success_rate ~ def_rush_sr_pct*as.factor(year),
+     data = .)
+
+summary(def_rush_sr_mod)
+
+def_rush_sr <- merge_stats %>%
+  ggplot(aes(x = def_rush_sr_pct, 
+             y = adj_def_rush_success_rate, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Rushing Success Rate',
+       x = '% of Rushing Defense Composed of Transfers',
+       y = 'Rushing Success Rate',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/def_rush_sr.png", 
+       plot = def_rush_sr,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+def_rush_sr
+```
+
+```{r}
+off_rush_exp_mod <- merge_stats %>%
+  lm(adj_off_rush_explosiveness ~ off_rush_exp_pct*as.factor(year),
+     data = .)
+
+summary(off_rush_exp_mod)
+
+off_rush_exp <- merge_stats %>%
+  ggplot(aes(x = off_rush_exp_pct, 
+             y = adj_off_rush_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Rushing Explosiveness',
+       x = '% of Rushing Offense Composed of Transfers',
+       y = 'Rushing Explosiveness',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/off_rush_exp.png", 
+       plot = off_rush_exp,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+off_rush_exp
+```
+
+```{r}
+def_rush_exp_mod <- merge_stats %>%
+  lm(adj_def_rush_explosiveness ~ def_rush_exp_pct*as.factor(year),
+     data = .)
+
+summary(def_rush_exp_mod)
+
+def_rush_exp <- merge_stats %>%
+  ggplot(aes(x = def_rush_exp_pct, 
+             y = adj_def_rush_explosiveness, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Rushing Explosiveness',
+       x = '% of Rushing Defense Composed of Transfers',
+       y = 'Rushing Explosiveness',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/def_rush_exp.png", 
+       plot = def_rush_exp,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+def_rush_exp
+```
+
+```{r}
+off_havoc_mod <- merge_stats %>%
+  lm(adj_off_havoc_front_seven ~ off_havoc_pct*as.factor(year),
+     data = .)
+
+summary(off_havoc_mod)
+
+off_havoc <- merge_stats %>%
+  ggplot(aes(x = off_havoc_pct, 
+             y = adj_off_havoc_front_seven, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Offense Havoc Rate',
+       x = '% of O-Line Composed of Transfers',
+       y = 'Front 7 Havoc Rate',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/off_havoc.png", 
+       plot = off_havoc,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+off_havoc
+```
+
+```{r}
+def_havoc_mod <- merge_stats %>%
+  lm(adj_def_havoc_front_seven ~ def_havoc_pct*as.factor(year),
+     data = .)
+
+summary(def_havoc_mod)
+
+def_havoc <- merge_stats %>%
+  ggplot(aes(x = def_havoc_pct, 
+             y = adj_def_havoc_front_seven, 
+             color = as.factor(year))) +
+  geom_point() +
+  geom_smooth(method = 'lm', se = FALSE) +
+  labs(title = 'Defense Havoc Rate',
+       x = '% of Front 7 Composed of Transfers',
+       y = 'Front 7 Havoc Rate',
+       color = 'Year') +
+  theme_fivethirtyeight() +
+  theme(plot.title = element_text(hjust = 0.5, size = 12),
+        plot.background = element_rect(fill = 'white'),
+        legend.position = 'top',
+        axis.title = element_text(),
+        panel.grid.major.x = element_blank())
+
+ggsave(filename = "Images/def_havoc.png", 
+       plot = def_havoc,
+       width = 6, 
+       height = 4, 
+       units = "in")
+
+def_havoc
+```

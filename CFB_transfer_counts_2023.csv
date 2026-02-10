@@ -1,0 +1,1057 @@
+team,position,total_transfers,total_players
+Alabama,CB,1,4
+Alabama,DB,1,19
+Alabama,DE,0,1
+Alabama,DL,0,13
+Alabama,DT,0,1
+Alabama,EDGE,0,1
+Alabama,LB,1,21
+Alabama,LS,0,4
+Alabama,OL,0,19
+Alabama,P,0,2
+Alabama,PK,0,5
+Alabama,QB,0,5
+Alabama,RB,0,8
+Alabama,S,0,2
+Alabama,TE,2,13
+Alabama,WR,1,21
+Arizona,CB,1,5
+Arizona,DB,1,14
+Arizona,DL,4,18
+Arizona,EDGE,0,2
+Arizona,LB,3,12
+Arizona,LS,0,2
+Arizona,OL,0,16
+Arizona,P,0,2
+Arizona,PK,1,2
+Arizona,QB,0,4
+Arizona,RB,0,7
+Arizona,S,0,3
+Arizona,TE,1,8
+Arizona,WR,1,15
+Arizona State,CB,0,2
+Arizona State,DB,4,21
+Arizona State,DE,1,4
+Arizona State,DL,5,16
+Arizona State,LB,3,9
+Arizona State,LS,1,2
+Arizona State,OL,7,21
+Arizona State,P,2,3
+Arizona State,PK,1,2
+Arizona State,QB,2,5
+Arizona State,RB,2,7
+Arizona State,S,1,4
+Arizona State,TE,0,7
+Arizona State,WR,4,18
+Arkansas,CB,1,3
+Arkansas,DB,3,21
+Arkansas,DL,3,16
+Arkansas,DT,1,2
+Arkansas,FB,0,1
+Arkansas,LB,2,12
+Arkansas,LS,0,4
+Arkansas,OL,2,21
+Arkansas,P,1,2
+Arkansas,PK,1,3
+Arkansas,QB,1,4
+Arkansas,RB,0,7
+Arkansas,S,0,2
+Arkansas,TE,2,9
+Arkansas,WR,3,16
+Auburn,CB,0,8
+Auburn,DB,0,4
+Auburn,DE,0,1
+Auburn,DL,4,16
+Auburn,LB,3,12
+Auburn,LS,0,3
+Auburn,NT,1,1
+Auburn,OL,5,18
+Auburn,P,0,2
+Auburn,PK,0,3
+Auburn,QB,1,7
+Auburn,RB,1,8
+Auburn,S,1,11
+Auburn,TE,1,8
+Auburn,WR,4,18
+BYU,CB,2,10
+BYU,DB,1,3
+BYU,DE,1,7
+BYU,DL,0,2
+BYU,DT,2,6
+BYU,LB,4,16
+BYU,LS,0,2
+BYU,OL,5,19
+BYU,P,0,2
+BYU,PK,1,3
+BYU,QB,1,6
+BYU,RB,2,12
+BYU,S,1,11
+BYU,TE,1,10
+BYU,WR,2,14
+Baylor,CB,1,8
+Baylor,DB,0,2
+Baylor,DE,0,1
+Baylor,DL,2,16
+Baylor,LB,2,15
+Baylor,LS,0,2
+Baylor,OL,2,18
+Baylor,P,0,1
+Baylor,PK,1,4
+Baylor,QB,2,5
+Baylor,RB,1,7
+Baylor,S,0,12
+Baylor,TE,1,9
+Baylor,WR,1,11
+Boston College,DB,3,15
+Boston College,DE,0,5
+Boston College,DL,1,9
+Boston College,DT,1,4
+Boston College,LB,0,13
+Boston College,LS,1,2
+Boston College,OL,2,18
+Boston College,P,0,2
+Boston College,PK,0,5
+Boston College,QB,1,7
+Boston College,RB,1,8
+Boston College,S,0,3
+Boston College,TE,0,8
+Boston College,WR,1,18
+California,DB,4,20
+California,DL,1,15
+California,FB,0,1
+California,LB,1,19
+California,LS,0,3
+California,OL,2,20
+California,P,2,2
+California,PK,0,3
+California,QB,1,5
+California,RB,4,8
+California,S,0,1
+California,TE,2,6
+California,WR,4,17
+Cincinnati,CB,0,4
+Cincinnati,DB,3,9
+Cincinnati,DE,1,5
+Cincinnati,DL,1,11
+Cincinnati,EDGE,0,1
+Cincinnati,LB,3,18
+Cincinnati,LS,0,3
+Cincinnati,OL,4,18
+Cincinnati,P,0,3
+Cincinnati,PK,2,5
+Cincinnati,QB,2,6
+Cincinnati,RB,1,8
+Cincinnati,S,0,4
+Cincinnati,TE,1,7
+Cincinnati,WR,6,13
+Clemson,C,0,1
+Clemson,CB,1,10
+Clemson,DB,0,4
+Clemson,DE,0,11
+Clemson,DL,0,3
+Clemson,DT,0,9
+Clemson,LB,0,11
+Clemson,LS,0,3
+Clemson,OL,0,21
+Clemson,P,0,2
+Clemson,PK,0,4
+Clemson,QB,1,5
+Clemson,RB,0,11
+Clemson,S,0,14
+Clemson,TE,0,8
+Clemson,WR,0,16
+Colorado,CB,0,3
+Colorado,DB,3,5
+Colorado,DE,3,4
+Colorado,DL,6,7
+Colorado,DT,2,2
+Colorado,G,3,4
+Colorado,LB,8,13
+Colorado,LS,2,4
+Colorado,OL,3,11
+Colorado,OT,0,4
+Colorado,P,1,2
+Colorado,PK,2,3
+Colorado,QB,1,5
+Colorado,RB,4,8
+Colorado,S,6,12
+Colorado,TE,1,8
+Colorado,WR,7,20
+Duke,CB,2,10
+Duke,DB,0,3
+Duke,DE,1,8
+Duke,DL,0,2
+Duke,DT,0,6
+Duke,LB,1,12
+Duke,LS,0,4
+Duke,OL,4,15
+Duke,P,0,1
+Duke,PK,0,3
+Duke,QB,0,4
+Duke,RB,0,8
+Duke,S,1,10
+Duke,TE,0,9
+Duke,WR,1,16
+Florida,CB,0,4
+Florida,DB,0,15
+Florida,DE,0,3
+Florida,DL,2,13
+Florida,DT,0,1
+Florida,EDGE,0,5
+Florida,LB,4,11
+Florida,LS,0,2
+Florida,OL,3,20
+Florida,P,0,3
+Florida,PK,0,2
+Florida,QB,1,6
+Florida,RB,1,8
+Florida,S,0,1
+Florida,TE,0,9
+Florida,WR,0,15
+Florida State,CB,0,1
+Florida State,DB,2,21
+Florida State,DE,0,1
+Florida State,DL,3,21
+Florida State,EDGE,1,1
+Florida State,LB,0,12
+Florida State,LS,1,3
+Florida State,OL,3,20
+Florida State,P,0,2
+Florida State,PK,1,3
+Florida State,QB,0,6
+Florida State,RB,0,7
+Florida State,TE,1,10
+Florida State,WR,1,15
+Georgia,C,0,1
+Georgia,CB,0,4
+Georgia,DB,0,18
+Georgia,DE,0,4
+Georgia,DL,0,10
+Georgia,DT,0,3
+Georgia,LB,0,14
+Georgia,LS,0,3
+Georgia,OL,0,20
+Georgia,P,0,2
+Georgia,PK,0,5
+Georgia,QB,0,6
+Georgia,RB,1,9
+Georgia,S,0,3
+Georgia,TE,0,8
+Georgia,WR,2,25
+Georgia Tech,C,0,1
+Georgia Tech,DB,1,18
+Georgia Tech,DE,0,2
+Georgia Tech,DL,2,14
+Georgia Tech,DT,0,1
+Georgia Tech,EDGE,0,3
+Georgia Tech,LB,3,15
+Georgia Tech,LS,1,4
+Georgia Tech,OL,2,16
+Georgia Tech,P,0,2
+Georgia Tech,PK,0,3
+Georgia Tech,QB,1,7
+Georgia Tech,RB,1,9
+Georgia Tech,S,0,3
+Georgia Tech,TE,2,6
+Georgia Tech,WR,4,16
+Houston,CB,1,1
+Houston,DB,3,20
+Houston,DE,0,2
+Houston,DL,1,13
+Houston,DT,0,2
+Houston,G,0,1
+Houston,LB,2,14
+Houston,LS,0,3
+Houston,OL,5,15
+Houston,P,0,2
+Houston,PK,2,3
+Houston,QB,1,7
+Houston,RB,1,10
+Houston,S,1,2
+Houston,TE,1,7
+Houston,WR,2,17
+Illinois,CB,0,1
+Illinois,DB,3,22
+Illinois,DE,0,1
+Illinois,DL,1,12
+Illinois,EDGE,0,1
+Illinois,LB,0,16
+Illinois,LS,1,4
+Illinois,OL,0,21
+Illinois,P,0,2
+Illinois,PK,0,3
+Illinois,QB,2,6
+Illinois,RB,0,7
+Illinois,S,0,1
+Illinois,TE,1,9
+Illinois,WR,0,15
+Indiana,C,0,1
+Indiana,CB,0,2
+Indiana,DB,3,22
+Indiana,DL,8,19
+Indiana,DT,0,1
+Indiana,LB,2,12
+Indiana,LS,1,3
+Indiana,OL,3,18
+Indiana,P,0,2
+Indiana,PK,0,2
+Indiana,QB,1,6
+Indiana,RB,2,8
+Indiana,S,0,1
+Indiana,TE,1,10
+Indiana,WR,3,15
+Iowa,DB,0,21
+Iowa,DE,0,3
+Iowa,DL,0,19
+Iowa,FB,0,1
+Iowa,LB,2,18
+Iowa,LS,0,2
+Iowa,OL,1,21
+Iowa,P,0,1
+Iowa,PK,1,3
+Iowa,QB,2,6
+Iowa,RB,0,7
+Iowa,TE,1,12
+Iowa,WR,2,15
+Iowa State,DB,0,24
+Iowa State,DE,1,4
+Iowa State,DL,0,11
+Iowa State,DT,0,2
+Iowa State,LB,1,19
+Iowa State,LS,0,3
+Iowa State,OL,0,24
+Iowa State,P,0,2
+Iowa State,PK,1,4
+Iowa State,QB,0,5
+Iowa State,RB,1,9
+Iowa State,TE,0,12
+Iowa State,WR,1,14
+Kansas,CB,0,4
+Kansas,DB,1,5
+Kansas,DE,2,7
+Kansas,DL,3,6
+Kansas,DT,0,8
+Kansas,LB,1,14
+Kansas,LS,0,2
+Kansas,OL,3,17
+Kansas,P,0,3
+Kansas,PK,2,4
+Kansas,QB,1,7
+Kansas,RB,1,9
+Kansas,S,0,9
+Kansas,TE,0,8
+Kansas,WR,0,16
+Kansas State,CB,1,10
+Kansas State,DB,0,6
+Kansas State,DE,0,9
+Kansas State,DL,1,3
+Kansas State,DT,0,5
+Kansas State,LB,0,14
+Kansas State,LS,0,2
+Kansas State,OL,0,18
+Kansas State,P,0,3
+Kansas State,PK,0,2
+Kansas State,QB,1,5
+Kansas State,RB,1,9
+Kansas State,S,1,13
+Kansas State,TE,0,9
+Kansas State,WR,1,16
+Kentucky,DB,2,17
+Kentucky,DE,0,3
+Kentucky,DL,0,13
+Kentucky,DT,1,2
+Kentucky,FB,0,2
+Kentucky,LB,1,15
+Kentucky,LS,1,3
+Kentucky,OL,5,19
+Kentucky,P,0,2
+Kentucky,PK,2,5
+Kentucky,QB,2,5
+Kentucky,RB,2,9
+Kentucky,S,0,1
+Kentucky,TE,0,7
+Kentucky,WR,0,16
+LSU,CB,2,6
+LSU,DB,2,5
+LSU,DE,3,9
+LSU,DL,2,5
+LSU,DT,1,5
+LSU,LB,1,14
+LSU,LS,0,3
+LSU,OL,1,17
+LSU,OT,0,1
+LSU,P,0,3
+LSU,PK,0,3
+LSU,QB,0,5
+LSU,RB,1,9
+LSU,S,1,12
+LSU,TE,0,5
+LSU,WR,1,16
+Louisville,CB,0,1
+Louisville,DB,5,19
+Louisville,DE,0,2
+Louisville,DL,3,14
+Louisville,DT,0,2
+Louisville,LB,1,13
+Louisville,LS,0,2
+Louisville,OL,6,21
+Louisville,P,0,2
+Louisville,PK,1,4
+Louisville,QB,3,9
+Louisville,RB,1,8
+Louisville,S,1,1
+Louisville,TE,1,6
+Louisville,WR,5,16
+Maryland,CB,0,4
+Maryland,DB,2,21
+Maryland,DL,1,11
+Maryland,LB,1,18
+Maryland,LS,0,3
+Maryland,OL,3,17
+Maryland,P,0,2
+Maryland,PK,0,2
+Maryland,QB,0,5
+Maryland,RB,0,6
+Maryland,S,0,1
+Maryland,TE,0,10
+Maryland,WR,2,18
+Miami,C,1,1
+Miami,CB,0,2
+Miami,DB,3,9
+Miami,DE,0,2
+Miami,DL,2,13
+Miami,DT,1,2
+Miami,EDGE,0,1
+Miami,LB,3,15
+Miami,LS,0,1
+Miami,OL,2,17
+Miami,P,0,3
+Miami,PK,0,2
+Miami,QB,0,6
+Miami,RB,1,9
+Miami,S,0,5
+Miami,TE,1,5
+Miami,WR,1,15
+Michigan,DB,1,23
+Michigan,DE,1,6
+Michigan,DL,0,12
+Michigan,EDGE,0,4
+Michigan,LB,1,19
+Michigan,LS,0,3
+Michigan,OL,3,24
+Michigan,P,1,3
+Michigan,PK,1,4
+Michigan,QB,1,6
+Michigan,RB,0,11
+Michigan,S,0,1
+Michigan,TE,1,11
+Michigan,WR,1,21
+Michigan State,C,0,1
+Michigan State,CB,0,2
+Michigan State,DB,3,20
+Michigan State,DE,1,2
+Michigan State,DL,3,15
+Michigan State,EDGE,0,1
+Michigan State,FB,0,1
+Michigan State,LB,1,12
+Michigan State,LS,0,3
+Michigan State,OL,0,18
+Michigan State,P,1,2
+Michigan State,PK,1,4
+Michigan State,QB,0,4
+Michigan State,RB,2,7
+Michigan State,S,0,1
+Michigan State,TE,3,10
+Michigan State,WR,1,15
+Minnesota,CB,0,1
+Minnesota,DB,3,17
+Minnesota,DL,1,18
+Minnesota,LB,2,14
+Minnesota,LS,0,2
+Minnesota,OL,0,20
+Minnesota,P,0,3
+Minnesota,PK,1,3
+Minnesota,QB,0,4
+Minnesota,RB,1,9
+Minnesota,S,1,1
+Minnesota,TE,0,9
+Minnesota,WR,2,14
+Mississippi State,CB,2,8
+Mississippi State,DB,2,6
+Mississippi State,DE,0,1
+Mississippi State,DL,0,14
+Mississippi State,DT,0,2
+Mississippi State,LB,0,13
+Mississippi State,LS,0,3
+Mississippi State,NT,0,1
+Mississippi State,OL,0,16
+Mississippi State,P,1,2
+Mississippi State,PK,2,5
+Mississippi State,QB,1,5
+Mississippi State,RB,1,8
+Mississippi State,S,1,12
+Mississippi State,TE,3,6
+Mississippi State,WR,1,13
+Missouri,CB,1,6
+Missouri,DB,0,8
+Missouri,DE,1,4
+Missouri,DL,2,10
+Missouri,DT,0,4
+Missouri,LB,0,13
+Missouri,LS,0,3
+Missouri,OL,2,18
+Missouri,P,1,2
+Missouri,PK,0,3
+Missouri,QB,1,7
+Missouri,RB,0,8
+Missouri,S,2,8
+Missouri,TE,0,7
+Missouri,WR,2,12
+NC State,CB,0,8
+NC State,DB,1,9
+NC State,DE,1,6
+NC State,DL,0,8
+NC State,DT,0,2
+NC State,EDGE,0,1
+NC State,G,0,1
+NC State,LB,0,14
+NC State,LS,0,2
+NC State,OL,2,18
+NC State,OT,0,4
+NC State,P,0,2
+NC State,PK,1,3
+NC State,QB,1,5
+NC State,RB,0,10
+NC State,S,0,6
+NC State,TE,0,7
+NC State,WR,2,16
+Nebraska,CB,0,1
+Nebraska,DB,1,21
+Nebraska,DE,0,2
+Nebraska,DL,1,18
+Nebraska,DT,0,1
+Nebraska,FB,1,4
+Nebraska,LB,2,22
+Nebraska,LS,1,3
+Nebraska,OL,3,19
+Nebraska,P,0,2
+Nebraska,PK,0,3
+Nebraska,QB,1,4
+Nebraska,RB,0,9
+Nebraska,S,0,3
+Nebraska,TE,2,10
+Nebraska,WR,2,16
+North Carolina,DB,4,21
+North Carolina,DE,0,3
+North Carolina,DL,0,12
+North Carolina,DT,0,1
+North Carolina,LB,1,16
+North Carolina,LS,0,3
+North Carolina,OL,1,19
+North Carolina,P,0,3
+North Carolina,PK,2,3
+North Carolina,QB,0,5
+North Carolina,RB,0,8
+North Carolina,S,0,1
+North Carolina,TE,0,7
+North Carolina,WR,2,19
+Northwestern,CB,0,1
+Northwestern,DB,0,15
+Northwestern,DL,3,16
+Northwestern,LB,0,12
+Northwestern,LS,0,1
+Northwestern,OL,0,14
+Northwestern,P,0,2
+Northwestern,PK,0,3
+Northwestern,QB,1,5
+Northwestern,RB,0,7
+Northwestern,S,0,3
+Northwestern,TE,0,10
+Northwestern,WR,2,14
+Notre Dame,CB,0,7
+Notre Dame,DB,0,3
+Notre Dame,DL,3,19
+Notre Dame,LB,0,10
+Notre Dame,LS,0,3
+Notre Dame,OL,0,20
+Notre Dame,P,1,3
+Notre Dame,PK,1,4
+Notre Dame,QB,1,3
+Notre Dame,RB,1,9
+Notre Dame,S,2,9
+Notre Dame,TE,0,11
+Notre Dame,WR,0,16
+Ohio State,CB,2,9
+Ohio State,DB,0,3
+Ohio State,DE,0,8
+Ohio State,DL,0,7
+Ohio State,DT,1,4
+Ohio State,LB,0,13
+Ohio State,LS,1,3
+Ohio State,OL,2,21
+Ohio State,P,0,2
+Ohio State,PK,0,4
+Ohio State,QB,1,6
+Ohio State,RB,0,9
+Ohio State,S,1,9
+Ohio State,TE,0,9
+Ohio State,WR,0,17
+Oklahoma,CB,0,3
+Oklahoma,DB,1,20
+Oklahoma,DL,6,21
+Oklahoma,LB,1,15
+Oklahoma,LS,0,2
+Oklahoma,OL,3,20
+Oklahoma,P,2,2
+Oklahoma,PK,0,4
+Oklahoma,QB,1,5
+Oklahoma,RB,0,8
+Oklahoma,S,0,2
+Oklahoma,TE,3,8
+Oklahoma,WR,2,16
+Oklahoma State,CB,1,9
+Oklahoma State,DB,0,3
+Oklahoma State,DE,1,11
+Oklahoma State,DT,1,3
+Oklahoma State,FB,1,4
+Oklahoma State,LB,1,17
+Oklahoma State,LS,0,3
+Oklahoma State,NT,0,5
+Oklahoma State,OL,2,22
+Oklahoma State,P,1,2
+Oklahoma State,PK,0,4
+Oklahoma State,QB,1,5
+Oklahoma State,RB,1,6
+Oklahoma State,S,0,13
+Oklahoma State,TE,1,4
+Oklahoma State,WR,1,16
+Ole Miss,CB,4,10
+Ole Miss,DB,1,5
+Ole Miss,DE,2,8
+Ole Miss,DL,2,2
+Ole Miss,DT,2,9
+Ole Miss,LB,2,14
+Ole Miss,LS,0,2
+Ole Miss,OL,2,19
+Ole Miss,P,0,3
+Ole Miss,PK,1,3
+Ole Miss,QB,2,7
+Ole Miss,RB,2,9
+Ole Miss,S,3,11
+Ole Miss,TE,1,8
+Ole Miss,WR,2,20
+Oregon,CB,0,1
+Oregon,DB,4,24
+Oregon,DE,1,3
+Oregon,DL,0,11
+Oregon,DT,0,2
+Oregon,LB,2,16
+Oregon,LS,0,4
+Oregon,OL,3,24
+Oregon,P,0,3
+Oregon,PK,0,3
+Oregon,QB,0,4
+Oregon,RB,0,8
+Oregon,S,0,2
+Oregon,TE,2,10
+Oregon,WR,3,14
+Oregon State,DB,1,19
+Oregon State,DE,0,1
+Oregon State,DL,2,13
+Oregon State,DT,0,1
+Oregon State,LB,2,20
+Oregon State,LS,0,3
+Oregon State,OL,1,22
+Oregon State,P,0,3
+Oregon State,PK,0,2
+Oregon State,QB,1,5
+Oregon State,RB,0,6
+Oregon State,S,0,3
+Oregon State,TE,1,9
+Oregon State,WR,0,20
+Penn State,CB,1,8
+Penn State,DB,0,3
+Penn State,DE,0,11
+Penn State,DL,0,5
+Penn State,DT,1,8
+Penn State,LB,0,13
+Penn State,LS,0,3
+Penn State,OL,1,23
+Penn State,P,1,4
+Penn State,PK,1,3
+Penn State,QB,0,4
+Penn State,RB,1,9
+Penn State,S,0,10
+Penn State,TE,0,7
+Penn State,WR,2,17
+Pittsburgh,CB,0,2
+Pittsburgh,DB,1,17
+Pittsburgh,DE,0,2
+Pittsburgh,DL,1,16
+Pittsburgh,DT,0,1
+Pittsburgh,LB,0,14
+Pittsburgh,LS,0,2
+Pittsburgh,OL,1,21
+Pittsburgh,P,1,4
+Pittsburgh,PK,0,2
+Pittsburgh,QB,2,6
+Pittsburgh,RB,1,6
+Pittsburgh,S,0,2
+Pittsburgh,TE,1,7
+Pittsburgh,WR,1,17
+Purdue,CB,0,1
+Purdue,DB,4,17
+Purdue,DE,0,1
+Purdue,DL,2,15
+Purdue,DT,1,2
+Purdue,EDGE,0,1
+Purdue,FB,0,1
+Purdue,LB,0,10
+Purdue,LS,1,2
+Purdue,OL,4,20
+Purdue,P,0,3
+Purdue,PK,0,4
+Purdue,QB,2,6
+Purdue,RB,0,8
+Purdue,S,1,2
+Purdue,TE,0,6
+Purdue,WR,1,21
+Rutgers,DB,3,28
+Rutgers,DE,0,1
+Rutgers,DL,2,21
+Rutgers,LB,0,14
+Rutgers,LS,0,3
+Rutgers,OL,0,24
+Rutgers,P,0,2
+Rutgers,PK,0,3
+Rutgers,QB,0,5
+Rutgers,RB,0,7
+Rutgers,S,0,1
+Rutgers,TE,1,6
+Rutgers,WR,2,17
+SMU,CB,5,10
+SMU,DB,0,3
+SMU,DE,2,11
+SMU,DL,0,3
+SMU,DT,2,7
+SMU,LB,2,6
+SMU,LS,0,3
+SMU,OL,5,23
+SMU,P,0,4
+SMU,PK,0,1
+SMU,QB,1,7
+SMU,RB,2,8
+SMU,S,2,9
+SMU,TE,1,12
+SMU,WR,3,19
+South Carolina,DB,0,20
+South Carolina,DE,0,3
+South Carolina,DL,1,7
+South Carolina,DT,0,3
+South Carolina,LB,2,13
+South Carolina,LS,0,3
+South Carolina,NT,0,1
+South Carolina,OL,4,21
+South Carolina,P,0,1
+South Carolina,PK,0,5
+South Carolina,QB,0,4
+South Carolina,RB,0,9
+South Carolina,TE,3,8
+South Carolina,WR,1,19
+Stanford,CB,0,7
+Stanford,DB,0,3
+Stanford,DE,0,2
+Stanford,DL,0,11
+Stanford,LB,2,17
+Stanford,LS,1,3
+Stanford,OL,2,15
+Stanford,P,0,2
+Stanford,PK,0,2
+Stanford,QB,1,6
+Stanford,RB,1,9
+Stanford,S,0,7
+Stanford,TE,0,6
+Stanford,WR,0,16
+Syracuse,DB,4,20
+Syracuse,DL,0,14
+Syracuse,FB,0,1
+Syracuse,LB,0,16
+Syracuse,LS,1,3
+Syracuse,OL,2,18
+Syracuse,P,1,2
+Syracuse,PK,0,3
+Syracuse,QB,1,4
+Syracuse,RB,0,9
+Syracuse,TE,0,6
+Syracuse,WR,0,13
+TCU,CB,1,6
+TCU,DB,0,3
+TCU,DL,2,11
+TCU,DT,0,2
+TCU,EDGE,0,4
+TCU,LB,0,19
+TCU,LS,0,3
+TCU,OL,3,21
+TCU,P,0,2
+TCU,PK,0,3
+TCU,QB,2,6
+TCU,RB,1,7
+TCU,S,0,12
+TCU,TE,0,6
+TCU,WR,6,22
+Tennessee,CB,0,3
+Tennessee,DB,1,18
+Tennessee,DL,1,21
+Tennessee,LB,2,14
+Tennessee,LS,0,3
+Tennessee,OL,2,22
+Tennessee,P,0,1
+Tennessee,PK,1,4
+Tennessee,QB,0,5
+Tennessee,RB,0,7
+Tennessee,S,0,2
+Tennessee,TE,1,7
+Tennessee,WR,1,17
+Texas,DB,2,16
+Texas,DE,0,3
+Texas,DL,1,11
+Texas,DT,0,1
+Texas,LB,0,16
+Texas,NT,0,1
+Texas,OL,0,19
+Texas,P,1,3
+Texas,PK,0,5
+Texas,QB,0,6
+Texas,RB,0,8
+Texas,S,0,8
+Texas,TE,0,7
+Texas,WR,1,16
+Texas A&M,CB,1,6
+Texas A&M,DB,2,13
+Texas A&M,DE,0,5
+Texas A&M,DL,0,10
+Texas A&M,DT,0,5
+Texas A&M,LB,2,17
+Texas A&M,LS,0,3
+Texas A&M,OL,2,20
+Texas A&M,P,1,3
+Texas A&M,PK,1,4
+Texas A&M,QB,1,6
+Texas A&M,RB,3,11
+Texas A&M,S,0,6
+Texas A&M,TE,1,9
+Texas A&M,WR,1,17
+Texas Tech,CB,0,2
+Texas Tech,DB,3,22
+Texas Tech,DE,0,1
+Texas Tech,DL,1,13
+Texas Tech,DT,0,1
+Texas Tech,EDGE,1,2
+Texas Tech,LB,1,20
+Texas Tech,LS,0,2
+Texas Tech,OL,1,19
+Texas Tech,P,0,2
+Texas Tech,PK,1,2
+Texas Tech,QB,0,4
+Texas Tech,RB,0,5
+Texas Tech,S,0,1
+Texas Tech,TE,0,7
+Texas Tech,WR,1,18
+UCF,DB,4,20
+UCF,DE,2,6
+UCF,DL,0,5
+UCF,DT,0,6
+UCF,EDGE,0,4
+UCF,LB,2,15
+UCF,LS,1,3
+UCF,OL,4,20
+UCF,P,0,2
+UCF,PK,1,3
+UCF,QB,1,5
+UCF,RB,1,7
+UCF,S,0,1
+UCF,TE,0,8
+UCF,WR,3,17
+UCLA,CB,0,2
+UCLA,DB,1,18
+UCLA,DL,2,18
+UCLA,DT,0,1
+UCLA,LB,1,13
+UCLA,LS,1,4
+UCLA,OL,3,20
+UCLA,P,0,2
+UCLA,PK,1,5
+UCLA,QB,1,6
+UCLA,RB,1,10
+UCLA,S,0,3
+UCLA,TE,1,8
+UCLA,WR,2,15
+UConn,DB,4,19
+UConn,DE,0,1
+UConn,DL,1,14
+UConn,DT,1,2
+UConn,LB,3,14
+UConn,LS,0,2
+UConn,OL,0,18
+UConn,P,0,3
+UConn,PK,0,2
+UConn,QB,1,5
+UConn,RB,1,9
+UConn,S,0,1
+UConn,TE,2,9
+UConn,WR,3,15
+USC,CB,2,7
+USC,DB,0,3
+USC,DE,2,6
+USC,DL,3,11
+USC,DT,0,2
+USC,LB,2,14
+USC,LS,0,3
+USC,OL,3,18
+USC,P,1,4
+USC,PK,0,3
+USC,QB,0,7
+USC,RB,1,7
+USC,S,0,7
+USC,TE,0,6
+USC,WR,1,14
+Utah,CB,1,9
+Utah,DB,1,3
+Utah,DE,1,5
+Utah,DL,0,4
+Utah,DT,0,8
+Utah,LB,1,14
+Utah,LS,0,2
+Utah,OL,0,19
+Utah,P,0,2
+Utah,PK,1,4
+Utah,QB,0,6
+Utah,RB,0,10
+Utah,S,0,9
+Utah,TE,2,12
+Utah,WR,2,15
+Vanderbilt,CB,0,7
+Vanderbilt,DB,0,6
+Vanderbilt,DE,0,2
+Vanderbilt,DL,2,10
+Vanderbilt,DT,0,3
+Vanderbilt,EDGE,0,1
+Vanderbilt,LB,2,12
+Vanderbilt,LS,0,2
+Vanderbilt,OL,0,21
+Vanderbilt,P,0,2
+Vanderbilt,PK,1,5
+Vanderbilt,QB,0,6
+Vanderbilt,RB,0,8
+Vanderbilt,S,0,8
+Vanderbilt,TE,1,7
+Vanderbilt,WR,1,15
+Virginia,C,1,2
+Virginia,CB,2,8
+Virginia,DB,0,2
+Virginia,DE,0,13
+Virginia,DL,1,5
+Virginia,DT,0,10
+Virginia,G,0,4
+Virginia,LB,0,13
+Virginia,LS,0,2
+Virginia,OL,1,13
+Virginia,OT,1,2
+Virginia,P,0,2
+Virginia,PK,0,3
+Virginia,QB,1,5
+Virginia,RB,1,11
+Virginia,S,0,9
+Virginia,TE,0,8
+Virginia,WR,1,14
+Virginia Tech,ATH,0,1
+Virginia Tech,CB,0,6
+Virginia Tech,DB,1,6
+Virginia Tech,DL,1,18
+Virginia Tech,FB,0,1
+Virginia Tech,LB,0,17
+Virginia Tech,LS,1,3
+Virginia Tech,OL,1,21
+Virginia Tech,P,0,3
+Virginia Tech,PK,0,2
+Virginia Tech,QB,1,6
+Virginia Tech,RB,1,7
+Virginia Tech,S,0,10
+Virginia Tech,TE,0,8
+Virginia Tech,WR,3,16
+Wake Forest,DB,0,23
+Wake Forest,DL,1,20
+Wake Forest,LB,1,11
+Wake Forest,LS,0,2
+Wake Forest,OL,0,21
+Wake Forest,OT,0,1
+Wake Forest,P,0,1
+Wake Forest,PK,0,4
+Wake Forest,QB,0,6
+Wake Forest,RB,0,7
+Wake Forest,S,0,2
+Wake Forest,TE,0,10
+Wake Forest,WR,1,17
+Washington,CB,1,8
+Washington,DB,1,6
+Washington,DE,0,6
+Washington,DL,0,10
+Washington,EDGE,0,5
+Washington,LB,2,12
+Washington,LS,0,3
+Washington,OL,1,19
+Washington,P,0,3
+Washington,PK,0,2
+Washington,QB,1,7
+Washington,RB,2,8
+Washington,S,0,9
+Washington,TE,1,8
+Washington,WR,1,15
+Washington State,CB,0,4
+Washington State,DB,0,20
+Washington State,DE,0,9
+Washington State,DL,1,5
+Washington State,DT,0,4
+Washington State,EDGE,0,3
+Washington State,LB,3,11
+Washington State,LS,0,3
+Washington State,OL,1,21
+Washington State,P,0,1
+Washington State,PK,0,2
+Washington State,QB,0,6
+Washington State,RB,0,9
+Washington State,S,1,4
+Washington State,TE,0,8
+Washington State,WR,3,17
+West Virginia,CB,2,7
+West Virginia,DB,0,4
+West Virginia,DE,0,1
+West Virginia,DL,3,18
+West Virginia,DT,0,2
+West Virginia,FB,1,1
+West Virginia,LB,1,15
+West Virginia,LS,0,2
+West Virginia,OL,0,14
+West Virginia,P,0,4
+West Virginia,PK,1,4
+West Virginia,QB,0,6
+West Virginia,RB,0,6
+West Virginia,S,2,8
+West Virginia,TE,1,8
+West Virginia,WR,3,17
+Wisconsin,CB,2,9
+Wisconsin,DB,0,4
+Wisconsin,DE,1,5
+Wisconsin,DL,0,11
+Wisconsin,DT,0,1
+Wisconsin,EDGE,0,1
+Wisconsin,LB,1,17
+Wisconsin,LS,0,4
+Wisconsin,OL,3,20
+Wisconsin,P,0,2
+Wisconsin,PK,1,5
+Wisconsin,QB,3,5
+Wisconsin,RB,0,6
+Wisconsin,S,0,10
+Wisconsin,TE,0,8
+Wisconsin,WR,4,17
